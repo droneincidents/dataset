@@ -1,8 +1,8 @@
 {
  "publisher": "DroneLedger",
  "site": "https://droneincidents.com",
- "generated": "2026-11-28T03:53:43+00:00",
- "release": "20261128T035348403623-b2aac7",
+ "generated": "2026-11-29T04:06:14+00:00",
+ "release": "20261129T040621506709-a5afa3",
  "license": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -57,7 +57,7 @@
   "manifest": "https://droneincidents.com/data/doi-snapshots.json",
   "note": "Concept DOI identifies the archive series, not this live release or any particular dossier revision. Exact version membership is published in the DOI binding manifest."
  },
- "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Fire reported after drone attack in Russia”, dossier auto-ru-2026-11-28-e794facc28, revision 2, updated 2026-11-28. https://droneincidents.com/incident/auto-ru-2026-11-28-e794facc28/",
+ "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Russia says it downed 1,246 drones, 400+ sent towards Moscow”, dossier russia-overnight-drone-wave-moscow-2026-11-28, revision 2, updated 2026-11-28. https://droneincidents.com/incident/russia-overnight-drone-wave-moscow-2026-11-28/",
  "note": "Unit costs are published third-party estimates with source, year and price basis; they vary widely. DroneLedger selects and links them; it does not produce its own cost figures.",
  "acquisitionNote": "acquisition: how each user obtains the type (domestic-production, licensed-production, import, localised-production, local-assembly, commercial-off-the-shelf, captured, unknown), with stage (planned, contracted, in-production, delivered, observed-operational, unknown, not-assessed) and typeIdentification (named or inferred), from open sources researched 2026-10-12. confidence concerns the route claim; contested = a party denies it, sources disagree, or it rests only on a party's claim. Catalogue background, not evidence about any specific incident.",
  "specsNote": "specs is legacy catalogue text kept for continuity. Its values are not individually bound to a quoted source and can differ from the type page. Source-bound figures, each with a literal quote, are in research.observations and in /api/v1/drone-profiles/<id>.json; cite those.",
@@ -18195,6 +18195,437 @@
     ],
     "recognition": [],
     "relations": [],
+    "costs": [],
+    "counterLayers": []
+   },
+   "acquisition": []
+  },
+  {
+   "id": "destinus-ruta",
+   "name": "Destinus Ruta",
+   "aliases": [
+    "Destinus Ruta B1",
+    "Destinus Ruta B2",
+    "Destinus Ruta B3"
+   ],
+   "category": "cruise-missile",
+   "manufacturer": "Destinus",
+   "countries": [
+    "NL",
+    "CH"
+   ],
+   "production": "See the dated, source-bound programme status in the research profile.",
+   "operators": [],
+   "unitCostUsd": {
+    "low": null,
+    "high": null,
+    "basis": "unknown",
+    "year": null,
+    "source": null,
+    "unit": "round"
+   },
+   "otherEstimates": [],
+   "specs": {},
+   "confidence": "medium",
+   "notes": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025. Ukrainian President Volodymyr Zelenskyy also called it a drone in November 2026, as reported by Euronews.",
+   "sources": [
+    "https://www.destinus.com/products/ruta-block-1",
+    "https://www.destinus.com/products/ruta-block-2",
+    "https://www.destinus.com/products/ruta-block-3",
+    "https://www.destinus.com/post/destinus-accelerates-ruta-block-3-development-program-with-rheinmetall-to-scale-european-long-range-strike-production",
+    "https://www.destinus.com/post/ruta-b1-the-production-system-behind-1-750-missiles",
+    "https://nos.nl/artikel/2639936-nederlandse-wapenfabrikant-laat-wereld-weten-onze-raketten-troffen-krimbrug",
+    "https://nos.nl/collectie/13965/artikel/2586473-dit-nederlandse-bedrijf-maakt-drones-waarmee-oekraine-doelen-diep-in-rusland-raakt",
+    "https://www.euronews.com/2026/11/17/how-ukrainian-forces-struck-putins-prized-and-heavily-defended-crimean-bridge",
+    "https://www.uid.admin.ch/Detail.aspx?lang=fr&uid_id=CHE-263.598.691",
+    "https://www.destinus.com/post/destinus-and-shield-ai-partner-to-integrate-hivemind-across-platforms-in-support-of-ukraine-and",
+    "https://www.destinus.com/"
+   ],
+   "countermeasures": [],
+   "research": {
+    "schemaVersion": 1,
+    "edition": "2026-11-27",
+    "names": {
+     "en": "Destinus Ruta",
+     "uk": "Дестінус Рута",
+     "ru": "Дестинус Рута",
+     "ar": "ديستينوس روتا",
+     "fa": "دستینوس روتا"
+    },
+    "summary": {
+     "en": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025. Ukrainian President Volodymyr Zelenskyy also called it a drone in November 2026, as reported by Euronews.",
+     "uk": "Destinus називає «Руту» крилатою ракетою і вказує три версії: блоки 1, 2 і 3. У жовтні 2025 року NOS назвала «Руту» дроном. У листопаді 2026 року президент України Володимир Зеленський також назвав її дроном, як повідомило Euronews.",
+     "ru": "Destinus называет «Руту» крылатой ракетой и указывает три версии: блоки 1, 2 и 3. В октябре 2025 года NOS назвала «Руту» дроном. В ноябре 2026 года президент Украины Владимир Зеленский тоже назвал её дроном, как сообщило Euronews.",
+     "ar": "تصف ديستينوس روتا بأنه صاروخ جوال وتعرض ثلاث نسخ منه هي البلوك ١ و٢ و٣. ووصفت هيئة الإذاعة الهولندية «إن أو إس» روتا بأنه مسيّرة في أكتوبر ٢٠٢٥. كما سمّاه الرئيس الأوكراني فولوديمير زيلينسكي مسيّرة في نوفمبر ٢٠٢٦ بحسب يورونيوز.",
+     "fa": "دستینوس روتا را موشک کروز می‌نامد و سه نسخه بلوک ۱، ۲ و ۳ را معرفی می‌کند. شبکه ان‌او‌اس در اکتبر ۲۰۲۵ روتا را پهپاد خواند. به گزارش یورونیوز، ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، نیز در نوامبر ۲۰۲۶ آن را پهپاد نامید."
+    },
+    "summarySourceIds": [
+     "destinus-ruta-b1",
+     "destinus-ruta-b2",
+     "destinus-ruta-b3",
+     "destinus-shield-ai",
+     "nos-destinus-visit",
+     "euronews-zelenskyy"
+    ],
+    "origin": null,
+    "originSourceIds": [],
+    "role": "one-way",
+    "sources": [
+     {
+      "id": "destinus-ruta-b1",
+      "url": "https://www.destinus.com/products/ruta-block-1",
+      "publisher": "Destinus",
+      "title": "Ruta Block 1",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-ruta-b2",
+      "url": "https://www.destinus.com/products/ruta-block-2",
+      "publisher": "Destinus",
+      "title": "Ruta Block 2",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-ruta-b3",
+      "url": "https://www.destinus.com/products/ruta-block-3",
+      "publisher": "Destinus",
+      "title": "Ruta Block 3",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-ruta-b3-development",
+      "url": "https://www.destinus.com/post/destinus-accelerates-ruta-block-3-development-program-with-rheinmetall-to-scale-european-long-range-strike-production",
+      "publisher": "Destinus",
+      "title": "Destinus Accelerates RUTA Block 3 Development Program with Rheinmetall to Scale European Long-Range Strike Production",
+      "kind": "manufacturer",
+      "published": "2026-05-18",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-ruta-production",
+      "url": "https://www.destinus.com/post/ruta-b1-the-production-system-behind-1-750-missiles",
+      "publisher": "Destinus",
+      "title": "Ruta B1: the production system behind 1,750 missiles",
+      "kind": "manufacturer",
+      "published": "2026-10-29",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "nos-crimean-bridge",
+      "url": "https://nos.nl/artikel/2639936-nederlandse-wapenfabrikant-laat-wereld-weten-onze-raketten-troffen-krimbrug",
+      "publisher": "NOS",
+      "title": "Nederlandse wapenfabrikant laat wereld weten: onze raketten troffen Krimbrug",
+      "kind": "reporting",
+      "published": "2026-11-17",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "nos-destinus-visit",
+      "url": "https://nos.nl/collectie/13965/artikel/2586473-dit-nederlandse-bedrijf-maakt-drones-waarmee-oekraine-doelen-diep-in-rusland-raakt",
+      "publisher": "NOS",
+      "title": "Dit Nederlandse bedrijf maakt drones waarmee Oekraïne doelen diep in Rusland raakt",
+      "kind": "reporting",
+      "published": "2025-10-14",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "euronews-zelenskyy",
+      "url": "https://www.euronews.com/2026/11/17/how-ukrainian-forces-struck-putins-prized-and-heavily-defended-crimean-bridge",
+      "publisher": "Euronews",
+      "title": "How Ukrainian forces struck Putin's prized and heavily defended Crimean bridge",
+      "kind": "reporting",
+      "published": "2026-11-17",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "swiss-uid",
+      "url": "https://www.uid.admin.ch/Detail.aspx?lang=fr&uid_id=CHE-263.598.691",
+      "publisher": "Office fédéral de la statistique",
+      "title": "Registre IDE · Payerne, Suisse",
+      "kind": "official",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-shield-ai",
+      "url": "https://www.destinus.com/post/destinus-and-shield-ai-partner-to-integrate-hivemind-across-platforms-in-support-of-ukraine-and",
+      "publisher": "Destinus",
+      "title": "Destinus and Shield AI Partner to Integrate Hivemind Across Platforms in Support of Ukraine and European Defense",
+      "kind": "manufacturer",
+      "published": "2025-11-19",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-portfolio",
+      "url": "https://www.destinus.com/",
+      "publisher": "Destinus",
+      "title": "Destinus product catalogue",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     }
+    ],
+    "observations": [],
+    "specFacts": [
+     {
+      "text": {
+       "en": "On 29 October 2026, Destinus said it had completed 1,750 Ruta Block 1 missiles and was producing about 300 per month. The reviewed sources give no independent confirmation of these figures.",
+       "uk": "29 жовтня 2026 року Destinus заявила, що виготовила 1750 ракет «Рута» блоку 1 і випускала близько 300 на місяць. Переглянуті джерела незалежно цих цифр не підтверджують.",
+       "ru": "29 октября 2026 года Destinus заявила, что выпустила 1750 ракет «Рута» блока 1 и производила около 300 в месяц. В рассмотренных источниках нет независимого подтверждения этих цифр.",
+       "ar": "في ٢٩ أكتوبر ٢٠٢٦ قالت ديستينوس إنها أتمّت تصنيع ١٬٧٥٠ صاروخ روتا من البلوك ١ وإن إنتاجها الشهري قارب ٣٠٠ صاروخ. ولم تؤكّد المصادر التي روجعت هذه الأرقام بصورة مستقلة.",
+       "fa": "دستینوس در ۲۹ اکتبر ۲۰۲۶ اعلام کرد ساخت ۱٬۷۵۰ موشک روتا بلوک ۱ را به پایان رسانده و ماهانه حدود ۳۰۰ فروند تولید می‌کرده است. منابع بررسی‌شده این ارقام را مستقلاً تأیید نمی‌کنند."
+      },
+      "sourceIds": [
+       "destinus-ruta-production"
+      ],
+      "key": "status",
+      "variant": "Destinus Ruta",
+      "quote": "Destinus has completed 1,750 Ruta B1 cruise missiles, with monthly output close to 300.",
+      "accessed": "2026-11-27"
+     },
+     {
+      "text": {
+       "en": "Destinus gives different range targets for Block 3 in its product listing consulted on 27 November 2026 and in its development announcement of 18 May 2026. Both figures are manufacturer targets.",
+       "uk": "Destinus наводить різні цільові показники дальності блоку 3 на сторінці продукту, переглянутій 27 листопада 2026 року, та в повідомленні про розробку від 18 травня 2026 року. Обидва показники є цілями виробника.",
+       "ru": "Destinus приводит разные целевые показатели дальности блока 3 на странице продукта, проверенной 27 ноября 2026 года, и в сообщении о разработке от 18 мая 2026 года. Оба показателя являются целями производителя.",
+       "ar": "تورد ديستينوس مستهدفين مختلفين لمدى البلوك ٣ في صفحة المنتج التي روجعت في ٢٧ نوفمبر ٢٠٢٦ وفي إعلان التطوير الصادر في ١٨ مايو ٢٠٢٦. وكلاهما مستهدف أعلنته الشركة المصنّعة.",
+       "fa": "دستینوس برای برد بلوک ۳ در صفحه محصول، که در ۲۷ نوامبر ۲۰۲۶ بررسی شد، و اطلاعیه توسعه ۱۸ مه ۲۰۲۶ دو هدف متفاوت اعلام کرده است. هر دو رقم هدف اعلامی سازنده‌اند."
+      },
+      "sourceIds": [
+       "destinus-ruta-b3",
+       "destinus-ruta-b3-development"
+      ],
+      "key": "status",
+      "variant": "B3",
+      "quote": "Range (targeting)",
+      "accessed": "2026-11-27"
+     }
+    ],
+    "recognition": [
+     {
+      "text": {
+       "en": "On 17 November 2026, Destinus claimed via a statement reported by NOS that seven Ruta missiles had hit the Crimean Bridge. The reviewed sources provide no independent confirmation of that count or identification of the block involved.",
+       "uk": "17 листопада 2026 року Destinus заявила, що в Кримський міст влучили сім ракет «Рута». Про заяву повідомила NOS. У переглянутих джерелах немає незалежного підтвердження кількості влучань або даних про версію ракети.",
+       "ru": "17 ноября 2026 года Destinus заявила, что в Крымский мост попали семь ракет «Рута». О заявлении сообщила NOS. В рассмотренных источниках нет независимого подтверждения числа попаданий или сведений о версии ракеты.",
+       "ar": "في ١٧ نوفمبر ٢٠٢٦ ادّعت ديستينوس في بيان نقلته هيئة الإذاعة الهولندية «إن أو إس» أن سبعة صواريخ روتا أصابت جسر القرم. ولم تقدّم المصادر التي روجعت تأكيداً مستقلاً للعدد أو تحديداً للنسخة المستخدمة.",
+       "fa": "در ۱۷ نوامبر ۲۰۲۶، دستینوس در بیانیه‌ای که شبکه ان‌او‌اس بازتاب داد، ادعا کرد هفت موشک روتا به پل کریمه اصابت کرده‌اند. در منابع بررسی‌شده شمار اصابت‌ها مستقلاً تأیید نشده و نسخه موشک نیز مشخص نشده است."
+      },
+      "sourceIds": [
+       "nos-crimean-bridge",
+       "euronews-zelenskyy"
+      ]
+     }
+    ],
+    "relations": [
+     {
+      "kind": "variant",
+      "name": "B1",
+      "sourceIds": [
+       "destinus-ruta-b1"
+      ]
+     },
+     {
+      "kind": "variant",
+      "name": "B2",
+      "sourceIds": [
+       "destinus-ruta-b2"
+      ]
+     },
+     {
+      "kind": "variant",
+      "name": "B3",
+      "sourceIds": [
+       "destinus-ruta-b3"
+      ]
+     }
+    ],
+    "costs": [],
+    "counterLayers": []
+   },
+   "acquisition": []
+  },
+  {
+   "id": "destinus-hornet",
+   "name": "Destinus Hornet",
+   "aliases": [
+    "Destinus Hornet B1",
+    "Destinus Hornet B2"
+   ],
+   "category": "interceptor",
+   "manufacturer": "Destinus",
+   "countries": [
+    "NL",
+    "CH"
+   ],
+   "production": "See the dated, source-bound programme status in the research profile.",
+   "operators": [],
+   "unitCostUsd": {
+    "low": null,
+    "high": null,
+    "basis": "unknown",
+    "year": null,
+    "source": null,
+    "unit": "round"
+   },
+   "otherEstimates": [],
+   "specs": {},
+   "confidence": "medium",
+   "notes": "Destinus describes Hornet Block 1 as an interceptor. It presents Block 2 as a dual-role system for interception and precision strike. The manufacturer product pages were consulted on 27 November 2026.",
+   "sources": [
+    "https://www.destinus.com/products/hornet-block-1",
+    "https://www.destinus.com/products/hornet-block-2",
+    "https://nos.nl/artikel/2640095-nrc-medewerkers-nederlandse-wapenfabrikant-schoten-zelf-drones-af-in-oekraine",
+    "https://nos.nl/artikel/2639936-nederlandse-wapenfabrikant-laat-wereld-weten-onze-raketten-troffen-krimbrug",
+    "https://www.uid.admin.ch/Detail.aspx?lang=fr&uid_id=CHE-263.598.691",
+    "https://www.destinus.com/post/destinus-and-shield-ai-partner-to-integrate-hivemind-across-platforms-in-support-of-ukraine-and",
+    "https://www.destinus.com/"
+   ],
+   "countermeasures": [],
+   "research": {
+    "schemaVersion": 1,
+    "edition": "2026-11-27",
+    "names": {
+     "en": "Destinus Hornet",
+     "uk": "Дестінус Хорнет",
+     "ru": "Дестинус Хорнет",
+     "ar": "ديستينوس هورنت",
+     "fa": "دستینوس هورنت"
+    },
+    "summary": {
+     "en": "Destinus describes Hornet Block 1 as an interceptor. It presents Block 2 as a dual-role system for interception and precision strike. The manufacturer product pages were consulted on 27 November 2026.",
+     "uk": "Destinus описує «Хорнет» блоку 1 як перехоплювач, а блок 2 — як систему для перехоплення й високоточних ударів. Сторінки виробника переглянуто 27 листопада 2026 року.",
+     "ru": "Destinus описывает «Хорнет» блока 1 как перехватчик, а блок 2 — как систему для перехвата и высокоточных ударов. Страницы производителя проверены 27 ноября 2026 года.",
+     "ar": "تصف ديستينوس هورنت البلوك ١ بأنه مسيّرة اعتراضية، وتعرض البلوك ٢ بوصفه منظومة ثنائية الدور للاعتراض والضربات الدقيقة. روجعت صفحات الشركة المصنّعة في ٢٧ نوفمبر ٢٠٢٦.",
+     "fa": "دستینوس هورنت بلوک ۱ را پهپاد رهگیر و بلوک ۲ را سامانه‌ای دوکاره برای رهگیری و حمله دقیق معرفی می‌کند. صفحات سازنده در ۲۷ نوامبر ۲۰۲۶ بررسی شد."
+    },
+    "summarySourceIds": [
+     "destinus-hornet-b1",
+     "destinus-hornet-b2"
+    ],
+    "origin": null,
+    "originSourceIds": [],
+    "role": "interception",
+    "sources": [
+     {
+      "id": "destinus-hornet-b1",
+      "url": "https://www.destinus.com/products/hornet-block-1",
+      "publisher": "Destinus",
+      "title": "Hornet Block 1",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-hornet-b2",
+      "url": "https://www.destinus.com/products/hornet-block-2",
+      "publisher": "Destinus",
+      "title": "Hornet Block 2",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "nos-nrc-hornet",
+      "url": "https://nos.nl/artikel/2640095-nrc-medewerkers-nederlandse-wapenfabrikant-schoten-zelf-drones-af-in-oekraine",
+      "publisher": "NOS",
+      "title": "NRC: medewerkers Nederlandse wapenfabrikant schoten zelf drones af in Oekraïne",
+      "kind": "reporting",
+      "published": "2026-11-19",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "nos-crimean-bridge",
+      "url": "https://nos.nl/artikel/2639936-nederlandse-wapenfabrikant-laat-wereld-weten-onze-raketten-troffen-krimbrug",
+      "publisher": "NOS",
+      "title": "Nederlandse wapenfabrikant laat wereld weten: onze raketten troffen Krimbrug",
+      "kind": "reporting",
+      "published": "2026-11-17",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "swiss-uid",
+      "url": "https://www.uid.admin.ch/Detail.aspx?lang=fr&uid_id=CHE-263.598.691",
+      "publisher": "Office fédéral de la statistique",
+      "title": "Registre IDE · Payerne, Suisse",
+      "kind": "official",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-shield-ai",
+      "url": "https://www.destinus.com/post/destinus-and-shield-ai-partner-to-integrate-hivemind-across-platforms-in-support-of-ukraine-and",
+      "publisher": "Destinus",
+      "title": "Destinus and Shield AI Partner to Integrate Hivemind Across Platforms in Support of Ukraine and European Defense",
+      "kind": "manufacturer",
+      "published": "2025-11-19",
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     },
+     {
+      "id": "destinus-portfolio",
+      "url": "https://www.destinus.com/",
+      "publisher": "Destinus",
+      "title": "Destinus product catalogue",
+      "kind": "manufacturer",
+      "published": null,
+      "accessed": "2026-11-27",
+      "accessMethod": "page"
+     }
+    ],
+    "observations": [],
+    "specFacts": [],
+    "recognition": [
+     {
+      "text": {
+       "en": "On 19 November 2026, NOS relayed an NRC report that Destinus employees tested the Hornet in Ukraine in attempts to intercept Russian drones. Destinus denied conducting military operations and said it provided technical support only. The reviewed sources provide no independent confirmation of the reported tests.",
+       "uk": "19 листопада 2026 року NOS переказала матеріал NRC про те, що працівники Destinus випробовували «Хорнет» в Україні, намагаючись перехопити російські дрони. Destinus заперечила, що проводила військові операції, і заявила, що надавала лише технічну підтримку. У переглянутих джерелах немає незалежного підтвердження цих випробувань.",
+       "ru": "19 ноября 2026 года NOS пересказала материал NRC о том, что сотрудники Destinus испытывали «Хорнет» в Украине, пытаясь перехватить российские дроны. Destinus отрицала проведение военных операций и заявила, что оказывала только техническую поддержку. В рассмотренных источниках нет независимого подтверждения этих испытаний.",
+       "ar": "في ١٩ نوفمبر ٢٠٢٦ نقلت هيئة الإذاعة الهولندية «إن أو إس» تقريراً لصحيفة «إن آر سي» أفاد بأن موظفي ديستينوس اختبروا هورنت في أوكرانيا بمحاولات لاعتراض مسيّرات روسية. ونفت الشركة تنفيذ عمليات عسكرية وقالت إنها قدّمت دعماً فنياً فقط. ولا تتضمن المصادر التي روجعت تأكيداً مستقلاً لهذه الاختبارات.",
+       "fa": "در ۱۹ نوامبر ۲۰۲۶، شبکه ان‌او‌اس گزارش روزنامه ان‌آر‌سی را بازتاب داد که کارکنان دستینوس هورنت را در اوکراین با تلاش برای رهگیری پهپادهای روسی آزمایش کرده‌اند. دستینوس انجام عملیات نظامی را رد کرد و گفت فقط پشتیبانی فنی ارائه کرده است. منابع بررسی‌شده این آزمایش‌ها را مستقلاً تأیید نمی‌کنند."
+      },
+      "sourceIds": [
+       "nos-nrc-hornet"
+      ]
+     }
+    ],
+    "relations": [
+     {
+      "kind": "variant",
+      "name": "B1",
+      "sourceIds": [
+       "destinus-hornet-b1"
+      ]
+     },
+     {
+      "kind": "variant",
+      "name": "B2",
+      "sourceIds": [
+       "destinus-hornet-b2"
+      ]
+     }
+    ],
     "costs": [],
     "counterLayers": []
    },
