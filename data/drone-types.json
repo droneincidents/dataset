@@ -1,8 +1,8 @@
 {
  "publisher": "DroneLedger",
  "site": "https://droneincidents.com",
- "generated": "2026-11-30T04:21:55+00:00",
- "release": "20261130T042202287219-424f17",
+ "generated": "2026-12-01T04:54:58+00:00",
+ "release": "20261201T045506958588-af6b3d",
  "license": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -57,7 +57,7 @@
   "manifest": "https://droneincidents.com/data/doi-snapshots.json",
   "note": "Concept DOI identifies the archive series, not this live release or any particular dossier revision. Exact version membership is published in the DOI binding manifest."
  },
- "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Airport disruption after drone alert in Leningrad Oblast”, dossier auto-ru-2026-11-30-5966002651, revision 4, updated 2026-11-30. https://droneincidents.com/incident/auto-ru-2026-11-30-5966002651/",
+ "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Residential damage reported after drone attack in Odesa”, dossier auto-ua-2026-11-30-c6aa8f3da7, revision 2, updated 2026-11-30. https://droneincidents.com/incident/auto-ua-2026-11-30-c6aa8f3da7/",
  "note": "Unit costs are published third-party estimates with source, year and price basis; they vary widely. DroneLedger selects and links them; it does not produce its own cost figures.",
  "acquisitionNote": "acquisition: how each user obtains the type (domestic-production, licensed-production, import, localised-production, local-assembly, commercial-off-the-shelf, captured, unknown), with stage (planned, contracted, in-production, delivered, observed-operational, unknown, not-assessed) and typeIdentification (named or inferred), from open sources researched 2026-10-12. confidence concerns the route claim; contested = a party denies it, sources disagree, or it rests only on a party's claim. Catalogue background, not evidence about any specific incident.",
  "specsNote": "specs is legacy catalogue text kept for continuity. Its values are not individually bound to a quoted source and can differ from the type page. Source-bound figures, each with a literal quote, are in research.observations and in /api/v1/drone-profiles/<id>.json; cite those.",
@@ -18227,7 +18227,7 @@
    "otherEstimates": [],
    "specs": {},
    "confidence": "medium",
-   "notes": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025. Ukrainian President Volodymyr Zelenskyy also called it a drone in November 2026, as reported by Euronews.",
+   "notes": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025.",
    "sources": [
     "https://www.destinus.com/products/ruta-block-1",
     "https://www.destinus.com/products/ruta-block-2",
@@ -18253,19 +18253,18 @@
      "fa": "دستینوس روتا"
     },
     "summary": {
-     "en": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025. Ukrainian President Volodymyr Zelenskyy also called it a drone in November 2026, as reported by Euronews.",
-     "uk": "Destinus називає «Руту» крилатою ракетою і вказує три версії: блоки 1, 2 і 3. У жовтні 2025 року NOS назвала «Руту» дроном. У листопаді 2026 року президент України Володимир Зеленський також назвав її дроном, як повідомило Euronews.",
-     "ru": "Destinus называет «Руту» крылатой ракетой и указывает три версии: блоки 1, 2 и 3. В октябре 2025 года NOS назвала «Руту» дроном. В ноябре 2026 года президент Украины Владимир Зеленский тоже назвал её дроном, как сообщило Euronews.",
-     "ar": "تصف ديستينوس روتا بأنه صاروخ جوال وتعرض ثلاث نسخ منه هي البلوك ١ و٢ و٣. ووصفت هيئة الإذاعة الهولندية «إن أو إس» روتا بأنه مسيّرة في أكتوبر ٢٠٢٥. كما سمّاه الرئيس الأوكراني فولوديمير زيلينسكي مسيّرة في نوفمبر ٢٠٢٦ بحسب يورونيوز.",
-     "fa": "دستینوس روتا را موشک کروز می‌نامد و سه نسخه بلوک ۱، ۲ و ۳ را معرفی می‌کند. شبکه ان‌او‌اس در اکتبر ۲۰۲۵ روتا را پهپاد خواند. به گزارش یورونیوز، ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، نیز در نوامبر ۲۰۲۶ آن را پهپاد نامید."
+     "en": "Destinus describes Ruta as a cruise missile and lists three versions, Blocks 1, 2 and 3. NOS called Ruta a drone in October 2025.",
+     "uk": "Destinus називає «Руту» крилатою ракетою і вказує три версії: блоки 1, 2 і 3. У жовтні 2025 року NOS назвала «Руту» дроном.",
+     "ru": "Destinus называет «Руту» крылатой ракетой и указывает три версии: блоки 1, 2 и 3. В октябре 2025 года NOS назвала «Руту» дроном.",
+     "ar": "تصف ديستينوس روتا بأنه صاروخ جوال وتعرض ثلاث نسخ منه هي البلوك ١ و٢ و٣. ووصفت هيئة الإذاعة الهولندية «إن أو إس» روتا بأنه مسيّرة في أكتوبر ٢٠٢٥.",
+     "fa": "دستینوس روتا را موشک کروز می‌نامد و سه نسخه بلوک ۱، ۲ و ۳ را معرفی می‌کند. شبکه ان‌او‌اس در اکتبر ۲۰۲۵ روتا را پهپاد خواند."
     },
     "summarySourceIds": [
      "destinus-ruta-b1",
      "destinus-ruta-b2",
      "destinus-ruta-b3",
      "destinus-shield-ai",
-     "nos-destinus-visit",
-     "euronews-zelenskyy"
+     "nos-destinus-visit"
     ],
     "origin": null,
     "originSourceIds": [],
