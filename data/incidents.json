@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12T04:39:41+00:00",
- "release": "20261212T043950295554-fb266b",
+ "generated": "2026-12-13T04:28:08+00:00",
+ "release": "20261213T042815913858-d5b077",
  "coverage": "Curated archive; not a complete or live record.",
  "license": {
   "name": "CC BY 4.0",
@@ -9,6 +9,1045 @@
   "excludes": "Quoted source passages and linked articles remain the copyright of their publishers; they are included as short quotations for verification. Linked media and satellite images remain the rights holders' property; no image or video licence is granted by this dataset. Fonts (SIL OFL) and map data (Natural Earth, public domain) keep their own terms. City and region names in automatically published dossiers are checked against GeoNames (geonames.org, CC BY 4.0). Drone drawings and animations are schematic illustrations of a type, not evidence about any incident."
  },
  "incidents": [
+  {
+   "id": "auto-ua-2026-12-13-678368043a",
+   "title": "Drone report in Ivano-Frankivsk region, Ukraine",
+   "place": "Ivano-Frankivsk region",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-13",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-13",
+   "updatedAt": "2026-12-13T03:35:28+00:00",
+   "summary": "According to an official source of an involved party (reported by 24 Kanal), drones were reported in Ivano-Frankivsk region, Ukraine on 13 Dec 2026. According to 24 Kanal, citing ГСЧС: a fire was reported.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "24 Kanal (2026-12-13)",
+     "url": "https://24tv.ua/ru/ivano-frankovskuju-oblast-vskolyhnuli-vzryvy-tuda-napravljalsja-reaktivnyj-bpla_n3225324",
+     "published": "2026-12-13",
+     "family": "24tv",
+     "publishedAt": "2026-12-13T00:45:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-13",
+     "text": "24 Kanal published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 48.92,
+    "lon": 24.71,
+    "level": "region",
+    "name": "Ivano-Frankivsk region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [
+    {
+     "field": "eventFacts",
+     "sourceUrl": "https://24tv.ua/ru/ivano-frankovskuju-oblast-vskolyhnuli-vzryvy-tuda-napravljalsja-reaktivnyj-bpla_n3225324",
+     "quote": "По данным ГСЧС, в результате российской атаки в Ивано-Франковском районе загорелось складское помещение.",
+     "speaker": "ГСЧС",
+     "role": "party",
+     "asOf": "2026-12-13T00:45:00+02:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "value": {
+      "kind": "fire",
+      "sourceIndex": 0,
+      "support": "загорелось складское помещение",
+      "frame": {
+       "place": "Ивано-Франковская область",
+       "date": "В ночь на 13 декабря"
+      }
+     },
+     "check": {
+      "checkedAt": "2026-12-13T03:35:28+00:00",
+      "contentHash": "4715a79122c79ecdbd842c5125d57cdfca9804f53f8660fc80bcd8468bf11cbf",
+      "finalUrl": "https://24tv.ua/ru/ivano-frankovskuju-oblast-vskolyhnuli-vzryvy-tuda-napravljalsja-reaktivnyj-bpla_n3225324",
+      "matchedIn": "article",
+      "robots": "allowed",
+      "digest": "3e0fbd11e0b64746a7d16ddf2dbf044280d39ad841c68e6b0890626637a714a9"
+     }
+    }
+   ],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [
+    {
+     "kind": "fire",
+     "sourceIndex": 0,
+     "support": "загорелось складское помещение",
+     "frame": {
+      "place": "Ивано-Франковская область",
+      "date": "В ночь на 13 декабря"
+     },
+     "quote": "По данным ГСЧС, в результате российской атаки в Ивано-Франковском районе загорелось складское помещение.",
+     "speaker": "ГСЧС",
+     "role": "party",
+     "sourceUrl": "https://24tv.ua/ru/ivano-frankovskuju-oblast-vskolyhnuli-vzryvy-tuda-napravljalsja-reaktivnyj-bpla_n3225324",
+     "asOf": "2026-12-13T00:45:00+02:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "checkedAt": "2026-12-13T03:35:28+00:00"
+    }
+   ],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-13",
+     "at": "2026-12-13T01:33:06.884+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ye-2026-12-12-94e75a93d0",
+   "title": "Drone report in Aden, Yemen",
+   "place": "Aden",
+   "country": "Yemen",
+   "countryCode": "YE",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-12",
+   "summary": "According to a cited source (reported by youlyou.com), drones were reported in Aden, Yemen on 12 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "youlyou.com (2026-12-12)",
+     "url": "https://www.youlyou.com/115538",
+     "published": "2026-12-12",
+     "family": "youlyou",
+     "publishedAt": "2026-12-12T15:42:10+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "youlyou.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 12.78,
+    "lon": 45.04,
+    "level": "city",
+    "name": "Aden"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T16:29:49.003+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ua-2026-12-12-40996830ae",
+   "title": "Drone report in Dnipro, Ukraine",
+   "place": "Dnipro",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-12",
+   "summary": "According to a cited source (reported by uazmi.com), drones were reported in Dnipro, Ukraine on 12 December 2026.",
+   "impact": "According to an official source of an involved party, via uazmi.com, as of 12 Dec 2026 08:30 UTC+02:00: civilian infrastructure damage, residential damage, vehicle damage and fire.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "uazmi.com (2026-12-12)",
+     "url": "https://uazmi.com/news/post/acf6ceda6d0421ab98be4d0430f8410e",
+     "published": "2026-12-12",
+     "family": "uazmi",
+     "publishedAt": "2026-12-12T08:30:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "uazmi.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 48.47,
+    "lon": 35.04,
+    "level": "city",
+    "name": "Dnipro"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-12T08:30:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_civilian_infrastructure",
+     "via": "uazmi.com",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-12T08:30:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "uazmi.com",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-12T08:30:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_vehicle",
+     "via": "uazmi.com",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-12T08:30:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "fire",
+     "via": "uazmi.com",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-12",
+     "at": "2026-12-12T12:28:47.898+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-undated-8a9458982c",
+   "title": "Drone report in Belgorod Oblast, Russia",
+   "place": "Belgorod Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "statement",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-12",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Belgorod Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": "2026-12-11",
+   "windowEnd": "2026-12-12",
+   "windowBasis": "source-relative-24h",
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Rossiyskaya Gazeta (2026-12-12)",
+     "url": "https://rg.ru/2026/12/12/chto-izvestno-o-nochnoj-atake-bpla-na-rossiiu-nad-kotoroj-sbili-pochti-900-dronov.html",
+     "published": "2026-12-12",
+     "family": "rg",
+     "publishedAt": "2026-12-12T08:44:00+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Rossiyskaya Gazeta published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 50.6,
+    "lon": 36.58,
+    "level": "region",
+    "name": "Belgorod Oblast"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T11:34:50.993+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-undated-081c31f7ae",
+   "title": "Drone report in Bryansk Oblast, Russia",
+   "place": "Bryansk Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "statement",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-12",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Bryansk Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": "2026-12-11",
+   "windowEnd": "2026-12-12",
+   "windowBasis": "source-relative-24h",
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Rossiyskaya Gazeta (2026-12-12)",
+     "url": "https://rg.ru/2026/12/12/chto-izvestno-o-nochnoj-atake-bpla-na-rossiiu-nad-kotoroj-sbili-pochti-900-dronov.html",
+     "published": "2026-12-12",
+     "family": "rg",
+     "publishedAt": "2026-12-12T08:44:00+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Rossiyskaya Gazeta published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 53.27,
+    "lon": 34.32,
+    "level": "region",
+    "name": "Bryansk Oblast"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T18:33:20.804+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-2026-12-12-f87e4e860b",
+   "title": "Drone report in Valuyki, Russia",
+   "place": "Valuyki",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-13",
+   "updatedAt": "2026-12-13",
+   "summary": "According to a cited source (reported by TASS), drones were reported in Valuyki, Russia on 12 December 2026.",
+   "impact": "According to an official source of an involved party, via TASS, as of 12 Dec 2026 20:08 UTC+00:00: fire.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "TASS (2026-12-12)",
+     "url": "https://tass.com/emergencies/2234145",
+     "published": "2026-12-12",
+     "family": "tass",
+     "publishedAt": "2026-12-12T20:08:58.000Z"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "TASS published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 50.2,
+    "lon": 38.12,
+    "level": "city",
+    "name": "Valuyki"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-12T20:08:58.000Z",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "fire",
+     "via": "TASS",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:25:41.090+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-2026-12-12-6e6c55e20f",
+   "title": "Drone report in Smolensk Oblast, Russia",
+   "place": "Smolensk Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-13",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Smolensk Oblast, Russia on 12 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Rossiyskaya Gazeta (2026-12-12)",
+     "url": "https://rg.ru/2026/12/12/chto-izvestno-o-nochnoj-atake-bpla-na-rossiiu-nad-kotoroj-sbili-pochti-900-dronov.html",
+     "published": "2026-12-12",
+     "family": "rg",
+     "publishedAt": "2026-12-12T08:44:00+03:00"
+    },
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/russia/1135151",
+     "published": "2026-12-12",
+     "family": "interfax",
+     "publisher": "Interfax",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-12T08:39+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Rossiyskaya Gazeta published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 54.78,
+    "lon": 32.05,
+    "level": "region",
+    "name": "Smolensk Oblast"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.491+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Interfax."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T18:35:13.201+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-2026-12-12-4dddcac561",
+   "title": "Drone report in Novgorod Oblast, Russia",
+   "place": "Novgorod Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-13",
+   "summary": "According to a cited source (reported by Fontanka), drones were reported in Novgorod Oblast, Russia on 12 December 2026.",
+   "impact": "According to an official source of an involved party, via Fontanka, as of 12 Dec 2026 10:09 UTC+03:00: industrial damage.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Fontanka (2026-12-12)",
+     "url": "https://www.fontanka.ru/2026/12/12/76828641/",
+     "published": "2026-12-12",
+     "family": "fontanka",
+     "publishedAt": "2026-12-12T10:09:19+03:00"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/uk/news/u-velykomu-novgorodi-drony-atakuvaly-zavod-okb-planeta-vyrobnyka-komponentiv-dlya-raket-yskander/",
+     "published": "2026-12-12",
+     "family": "militarnyi",
+     "publisher": "Militarnyi",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-12T09:13:56+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "Fontanka published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 58.52,
+    "lon": 31.27,
+    "level": "region",
+    "name": "Novgorod Oblast"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-12T10:09:19+03:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_industrial",
+     "via": "Fontanka",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.487+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Militarnyi."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T12:29:00.095+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ir-2026-12-12-04f4ad7d8d",
+   "title": "Drone report in Bushehr, Iran",
+   "place": "Bushehr",
+   "country": "Iran",
+   "countryCode": "IR",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-12",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-12",
+   "summary": "According to a cited source (reported by kiprinform.com), drones were reported in Bushehr, Iran on 12 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [
+    {
+     "asReported": "mq-9",
+     "type": "mq-9-reaper",
+     "count": null,
+     "countMetric": null,
+     "sourceIndex": 0
+    }
+   ],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "kiprinform.com (2026-12-12)",
+     "url": "https://www.kiprinform.com/news/ksir-zayavil-chto-sbil-amerikanskiy-bespilotnik-mq-9-k-yugu-ot-bushera/",
+     "published": "2026-12-12",
+     "family": "kiprinform",
+     "publishedAt": "2026-12-12T22:41:37+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-12",
+     "text": "kiprinform.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 28.97,
+    "lon": 50.84,
+    "level": "city",
+    "name": "Bushehr"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-12",
+     "at": "2026-12-12T22:24:53.895+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
   {
    "id": "auto-ua-2026-12-11-e0f872397d",
    "title": "Drone report in Zaporizhzhia region, Ukraine",
@@ -29,8 +1068,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-11",
-   "updatedAt": "2026-12-11",
-   "summary": "According to a cited source (reported by uzax.com), drones were reported in Zaporizhzhia region, Ukraine on 11 December 2026.",
+   "updatedAt": "2026-12-13T03:35:28+00:00",
+   "summary": "According to an official source of an involved party (reported by uzax.com), drones were reported in Zaporizhzhia region, Ukraine on 11 Dec 2026. According to uzax.com: a reported hit affected a vehicle.",
    "impact": "According to an official source of an involved party, via uzax.com, as of 11 Dec 2026 12:08 UTC+03:00: residential damage, vehicle damage and fire.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -112,7 +1151,36 @@
    ],
    "series": [],
    "plainSummary": {},
-   "autoEnrichments": [],
+   "autoEnrichments": [
+    {
+     "field": "eventFacts",
+     "sourceUrl": "https://uzax.com/ua/pmrvb",
+     "quote": "Russian forces struck a public transport vehicle carrying passengers in Zaporizhzhia, Ukraine, on December 11, 2026, killing five people and injuring seven others.",
+     "speaker": "uzax.com",
+     "role": "publisher",
+     "asOf": "2026-12-11T12:08:13+03:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "value": {
+      "kind": "hit",
+      "sourceIndex": 0,
+      "support": "struck a public transport vehicle carrying passengers",
+      "frame": {
+       "place": "Zaporizhzhia",
+       "date": "December 11, 2026"
+      },
+      "object": "vehicle"
+     },
+     "check": {
+      "checkedAt": "2026-12-13T03:35:28+00:00",
+      "contentHash": "eab5634a7ad1f494230c7814703eff72ec4a765f3f603242aa0789f7318bdad6",
+      "finalUrl": "https://uzax.com/ua/pmrvb",
+      "matchedIn": "article",
+      "robots": "allowed",
+      "digest": "e9235858e565fc1292f5f05a8a0e167f2ebeebcb16adce6f88e6e616016781b5"
+     }
+    }
+   ],
    "revision": 2,
    "media": [],
    "operationalEffects": [],
@@ -137,7 +1205,26 @@
    "assessment_droneType_level": null,
    "assessment_droneType_range_low": null,
    "assessment_droneType_range_high": null,
-   "eventFacts": [],
+   "eventFacts": [
+    {
+     "kind": "hit",
+     "sourceIndex": 0,
+     "support": "struck a public transport vehicle carrying passengers",
+     "frame": {
+      "place": "Zaporizhzhia",
+      "date": "December 11, 2026"
+     },
+     "object": "vehicle",
+     "quote": "Russian forces struck a public transport vehicle carrying passengers in Zaporizhzhia, Ukraine, on December 11, 2026, killing five people and injuring seven others.",
+     "speaker": "uzax.com",
+     "role": "publisher",
+     "sourceUrl": "https://uzax.com/ua/pmrvb",
+     "asOf": "2026-12-11T12:08:13+03:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "checkedAt": "2026-12-13T03:35:28+00:00"
+    }
+   ],
    "history": [
     {
      "revision": 2,
@@ -1034,7 +2121,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-11",
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-13",
    "summary": "According to a cited source, drones were reported in Velikiy Novgorod, Russia on 11 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -1059,6 +2146,36 @@
      "published": "2026-12-11",
      "family": "tsn",
      "publishedAt": "2026-12-11T08:51:58+02:00"
+    },
+    {
+     "label": "Kyiv Independent",
+     "url": "https://kyivindependent.com/fires-reported-at-russian-baltic-sea-port-near-chemical-plant-amid-overnight-drone-attacks/",
+     "published": "2026-12-11",
+     "family": "kyiv-independent",
+     "publisher": "Kyiv Independent",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-11T05:21:35.000+00:00"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/uk/news/u-rosiyi-drony-atakuvaly-himzavod-akron-u-velykomu-novgorodi-ta-port-ust-luga/",
+     "published": "2026-12-11",
+     "family": "militarnyi",
+     "publisher": "Militarnyi",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-11T08:01:13+02:00"
+    },
+    {
+     "label": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92660",
+     "published": "2026-12-11",
+     "family": "kyiv-post",
+     "publisher": "Kyiv Post",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-11T09:10:27+02:00"
     }
    ],
    "timeline": [
@@ -1078,7 +2195,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1104,6 +2221,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.480+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Kyiv Independent, Kyiv Post, Militarnyi."
+    },
     {
      "revision": 2,
      "date": "2026-12-11",
@@ -1335,8 +2458,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-11",
-   "updatedAt": "2026-12-12T04:36:06+00:00",
-   "summary": "According to Interfax, citing Moscow mayor Sergei Sobyanin: a drone was reportedly shot down.",
+   "updatedAt": "2026-12-13T03:35:28+00:00",
+   "summary": "According to Interfax, citing Moscow mayor Sergei Sobyanin: a drone was reportedly shot down; drone debris fell.",
    "impact": "According to Interfax, as of 11 Dec 2026 17:49 UTC+03:00: airport disruption.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -1451,6 +2574,33 @@
       "robots": "allowed",
       "digest": "bd2ee3b8bba92bf3c26bdba52f65684c1e6a4282c4ce8749c64e03394790b95a"
      }
+    },
+    {
+     "field": "eventFacts",
+     "sourceUrl": "https://www.interfax.ru/moscow/1135056",
+     "quote": "В своем канале в Max мэр уточнил, что на месте падения обломков БПЛА работают специалисты экстренных служб.",
+     "speaker": "Сергей Собянин",
+     "role": "party",
+     "asOf": "2026-12-11T17:21+03:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "value": {
+      "kind": "debris_fell",
+      "sourceIndex": 1,
+      "support": "на месте падения обломков БПЛА работают специалисты экстренных служб",
+      "frame": {
+       "place": "Москву",
+       "date": "11 декабря"
+      }
+     },
+     "check": {
+      "checkedAt": "2026-12-13T03:35:28+00:00",
+      "contentHash": "cbb20015a8f28d91c14c586b7354b7d4ea2bdc4167e904fd2cb06ee525233cb9",
+      "finalUrl": "https://www.interfax.ru/moscow/1135056",
+      "matchedIn": "article",
+      "robots": "allowed",
+      "digest": "d565a12abe94b8beac2b0e62521f6f7b5fe163ea17b9763bb62df82393a337aa"
+     }
     }
    ],
    "revision": 3,
@@ -1494,6 +2644,23 @@
      "method": "ai-assisted-source-check",
      "eventScope": "same-incident",
      "checkedAt": "2026-12-12T04:36:06+00:00"
+    },
+    {
+     "kind": "debris_fell",
+     "sourceIndex": 1,
+     "support": "на месте падения обломков БПЛА работают специалисты экстренных служб",
+     "frame": {
+      "place": "Москву",
+      "date": "11 декабря"
+     },
+     "quote": "В своем канале в Max мэр уточнил, что на месте падения обломков БПЛА работают специалисты экстренных служб.",
+     "speaker": "Сергей Собянин",
+     "role": "party",
+     "sourceUrl": "https://www.interfax.ru/moscow/1135056",
+     "asOf": "2026-12-11T17:21+03:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "checkedAt": "2026-12-13T03:35:28+00:00"
     }
    ],
    "history": [
@@ -2899,7 +4066,7 @@
    "locationPrecision": "unknown",
    "checkedAt": "2026-12-11",
    "autoCheckedAt": null,
-   "updatedAt": "2026-12-11",
+   "updatedAt": "2026-12-13",
    "summary": "The Rostov governor described a combined missile and drone attack in Taganrog on 9 December 2026 and reported damage to homes. Russia’s disaster medicine centre separately reported nine deaths and 101 people affected on 10 December, updating earlier figures. Russia’s Investigative Committee said it had opened a criminal case. These accounts do not establish which weapon caused individual casualties or damage.",
    "impact": "Russia’s disaster medicine centre reported nine deaths and 101 people affected as of 10 December. The Rostov governor reported damage to homes.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -3002,6 +4169,56 @@
      "family": "rostov-regional-government",
      "publisher": "Rostov Oblast governor",
      "language": "ru"
+    },
+    {
+     "label": "161.ru",
+     "url": "https://161.ru/text/incidents/2026/12/09/76821336/",
+     "published": "2026-12-09",
+     "family": "161ru",
+     "publisher": "161.ru",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T14:37:22+03:00"
+    },
+    {
+     "label": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/09/multiple-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
+     "published": "2026-12-09",
+     "family": "moscow-times",
+     "publisher": "The Moscow Times",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T15:29:20+03:00"
+    },
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/russia/1134453",
+     "published": "2026-12-09",
+     "family": "interfax",
+     "publisher": "Interfax",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T16:14+03:00"
+    },
+    {
+     "label": "Radio Svoboda",
+     "url": "https://www.radiosvoboda.org/a/news-tahanroh-ataka/33916449.html",
+     "published": "2026-12-09",
+     "family": "rferl",
+     "publisher": "Radio Svoboda",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T14:12:36+00:00"
+    },
+    {
+     "label": "RFI",
+     "url": "https://www.rfi.fr/fr/en-bref/20261209-russie-au-moins-8-personnes-tu%C3%A9es-et-77-bless%C3%A9es-dans-une-attaque-massive-ukrainienne-dans-le-sud",
+     "published": "2026-12-09",
+     "family": "rfi",
+     "publisher": "RFI",
+     "language": "fr",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T17:24:04+00:00"
     }
    ],
    "timeline": [
@@ -3036,7 +4253,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -3062,6 +4279,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.462+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: 161.ru, Interfax, RFI, Radio Svoboda, The Moscow Times."
+    },
     {
      "revision": 4,
      "date": "2026-12-11",
@@ -4061,7 +5284,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-10",
-   "updatedAt": "2026-12-10T03:47:24+00:00",
+   "updatedAt": "2026-12-13",
    "summary": "According to jamaicaobserver.com, citing Colombian President Abelardo de la Espriella: a drone crashed.",
    "impact": "According to aroundprague.cz, as of 10 Dec 2026 07:26 UTC+01:00: residential damage. According to nobullsnews.com, as of 10 Dec 2026 01:02 UTC+00:00: residential damage. According to an official source of an involved party, via report.az, as of 10 Dec 2026 09:31 UTC+04:00: residential damage. According to Times Now, as of 10 Dec 2026 03:55 UTC+05:30: 1 person killed. According to an official source of an involved party, via jamaicaobserver.com, as of 09 Dec 2026 21:37 UTC+00:00: 1 person killed.",
    "evidence": "Automatically compiled and published from 21 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -4247,6 +5470,76 @@
      "url": "https://www.skynewsarabia.com/world/1910201-نجاة-رئيس-كولومبيا-هجوم-استهدف-مروحيته",
      "published": "2026-12-09",
      "family": "skynewsarabia"
+    },
+    {
+     "label": "CNA (Reuters)",
+     "url": "https://www.channelnewsasia.com/world/colombia-president-says-target-drone-attack-6660026",
+     "published": "2026-12-10",
+     "family": "reuters",
+     "publisher": "CNA (Reuters)",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-10T13:58:21+08:00"
+    },
+    {
+     "label": "ABC",
+     "url": "https://www.abc.es/internacional/espriella-denuncia-intento-atentado-drones-disidencias-farc-20261210074014-nt.html",
+     "published": "2026-12-10",
+     "family": "abc",
+     "publisher": "ABC",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-10T07:40:14+01:00"
+    },
+    {
+     "label": "UnoTV",
+     "url": "https://www.unotv.com/internacional/atentado-dron-helicoptero-presidente-colombia-pasto/",
+     "published": "2026-12-09",
+     "family": "unotv",
+     "publisher": "UnoTV",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T22:11:35+00:00"
+    },
+    {
+     "label": "El País (Uruguay)",
+     "url": "https://www.elpais.com.uy/mundo/presidente-de-colombia-denuncia-un-atentado-con-dron-contra-su-helicoptero-que-dejo-un-muerto-y-un-herido-grave",
+     "published": "2026-12-10",
+     "family": "el-pais-uy",
+     "publisher": "El País (Uruguay)",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-10T02:30:00-03:00"
+    },
+    {
+     "label": "Münchner Merkur (dpa)",
+     "url": "https://www.merkur.de/politik/drohnenangriff-auf-kolumbiens-praesidenten-hubschrauber-zr-94631829.html",
+     "published": "2026-12-10",
+     "family": "dpa",
+     "publisher": "Münchner Merkur (dpa)",
+     "language": "de",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-10T09:02:47+01:00"
+    },
+    {
+     "label": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/10/colombie-apres-lattaque-au-drone-contre-le-president-les-autorites-a-la-recherche-des-aute",
+     "published": "2026-12-10",
+     "family": "euronews",
+     "publisher": "Euronews",
+     "language": "fr",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-10T18:53:20+01:00"
+    },
+    {
+     "label": "La FM",
+     "url": "https://www.lafm.com.co/orden-publico/atentado-abelardo-de-la-espriella-dron-explosivo-pasto-alias-caregato-419715",
+     "published": "2026-12-09",
+     "family": "lafm",
+     "publisher": "La FM",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-09T23:48:59.042000+00:00"
     }
    ],
    "timeline": [
@@ -4482,7 +5775,7 @@
      }
     }
    ],
-   "revision": 18,
+   "revision": 31,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -4526,6 +5819,24 @@
     }
    ],
    "history": [
+    {
+     "revision": 31,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.323+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: La FM."
+    },
+    {
+     "revision": 30,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.305+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: El País (Uruguay), Euronews, Münchner Merkur (dpa), UnoTV."
+    },
+    {
+     "revision": 29,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.273+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: ABC, CNA (Reuters)."
+    },
     {
      "revision": 18,
      "date": "2026-12-10",
@@ -8223,7 +9534,7 @@
    "locationPrecision": "unknown",
    "checkedAt": "2026-12-07",
    "autoCheckedAt": null,
-   "updatedAt": "2026-12-08",
+   "updatedAt": "2026-12-13",
    "summary": "A Reuters journalist witnessed a drone strike an office tower in Riyadh on 6 December 2026. Saudi Civil Defense separately reported limited damage and no injuries.",
    "impact": "Saudi Civil Defense reported limited damage and no injuries. Reuters could not immediately assess the extent of the damage.",
    "evidence": "Reuters reported what its journalist witnessed. Saudi Civil Defense separately reported its response and preliminary impact assessment. Other reports of intercepted drones describe separate claims.",
@@ -8295,6 +9606,66 @@
      "language": "ar",
      "role": "additional reporting",
      "publishedAt": "2026-12-06T19:12:58.372+00:00"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%85%D8%B1%D8%A9/20261206-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A8%D8%B1%D8%AC-%D9%81%D9%8A-%D9%88%D8%B3%D8%B7-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%A8%D9%88%D8%A7%D8%B3%D8%B7%D8%A9-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9-%D8%BA%D8%AF%D8%A7%D8%A9-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81%D9%87",
+     "published": "2026-12-06",
+     "family": "afp",
+     "publisher": "France 24",
+     "language": "ar",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T17:53:15+00:00"
+    },
+    {
+     "label": "Al Mashhad",
+     "url": "https://www.almashhad.com/article/773112298002792-News/379635370104682-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D8%AD%D9%88%D8%AB%D9%8A-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%8A%D9%84%D8%AD%D9%82-%D8%A3%D8%B6%D8%B1%D8%A7%D8%B1%D8%A7-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9-%D8%A8%D8%A8%D8%B1%D8%AC-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6/",
+     "published": "2026-12-06",
+     "family": "almashhad",
+     "publisher": "Al Mashhad",
+     "language": "ar",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T17:26:21+00:00"
+    },
+    {
+     "label": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower",
+     "published": "2026-12-06",
+     "family": "aljazeera",
+     "publisher": "Al Jazeera",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T20:24:16+00:00"
+    },
+    {
+     "label": "Al-Monitor (Reuters)",
+     "url": "https://www.al-monitor.com/originals/2026/12/riyadhs-iconic-faisaliah-tower-struck-drone-houthi-attack",
+     "published": "2026-12-06",
+     "family": "reuters",
+     "publisher": "Al-Monitor (Reuters)",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T15:31:19-05:00"
+    },
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/world/1133714",
+     "published": "2026-12-06",
+     "family": "interfax",
+     "publisher": "Interfax",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T23:39+03:00"
+    },
+    {
+     "label": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/news/2026/12/07/8066359/",
+     "published": "2026-12-07",
+     "family": "ukrainska-pravda",
+     "publisher": "Ukrainska Pravda",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-07T03:12:00+02:00"
     }
    ],
    "timeline": [
@@ -8319,7 +9690,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 16,
+   "revision": 18,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -8345,6 +9716,18 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 18,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.519+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Al Jazeera, Al Mashhad, Al-Monitor (Reuters), Interfax, Ukrainska Pravda."
+    },
+    {
+     "revision": 17,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.501+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: France 24."
+    },
     {
      "revision": 16,
      "date": "2026-12-08",
@@ -11687,7 +13070,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-05",
-   "updatedAt": "2026-12-05",
+   "updatedAt": "2026-12-13",
    "summary": "According to a cited source (reported by Radio Dabanga), drones were reported in West Kordofan region, Sudan on 4 December 2026.",
    "impact": "According to an official source of an involved party, via Radio Dabanga, as of 05 Dec 2026 11:56 UTC+00:00: more than 30 people killed.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -11712,6 +13095,26 @@
      "published": "2026-12-05",
      "family": "dabangasudan",
      "publishedAt": "2026-12-05T11:56:44+00:00"
+    },
+    {
+     "label": "France 24",
+     "url": "https://www.france24.com/ar/%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/20261206-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%BA%D8%B1%D8%A8-%D9%83%D8%B1%D8%AF%D9%81%D8%A7%D9%86-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%B9%D8%B1%D8%A8%D8%A9-%D9%85%D8%AF%D9%86%D9%8A%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%AF-%D8%A7%D9%84%D8%AF%D8%A8%D8%A8-%D9%85%D9%82%D8%AA%D9%84-%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%85%D8%AD%D8%A7%D9%85%D9%88-%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%B1%D8%A6",
+     "published": "2026-12-06",
+     "family": "afp",
+     "publisher": "France 24",
+     "language": "ar",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-06T23:26:52+00:00"
+    },
+    {
+     "label": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2644273/drone-strike-kills-23-in-sudans-west-kordofan",
+     "published": "2026-12-07",
+     "family": "reuters",
+     "publisher": "The Express Tribune",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-07T00:47:11+00:00"
     }
    ],
    "timeline": [
@@ -11745,7 +13148,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -11771,6 +13174,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.601+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: France 24, The Express Tribune."
+    },
     {
      "revision": 2,
      "date": "2026-12-05",
@@ -19079,7 +20488,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-01",
-   "updatedAt": "2026-12-04",
+   "updatedAt": "2026-12-13",
    "summary": "According to an official source of an involved party (reported by topnews.ru), drones were reported in Leningrad Oblast, Russia on 01 Dec 2026. According to Current Time, citing Александр Дрозденко: the source reported no casualties; this is not an independent finding.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -19113,6 +20522,16 @@
      "language": "ru",
      "role": "additional reporting",
      "publishedAt": "2026-12-01T06:57:48Z"
+    },
+    {
+     "label": "Militarnyi",
+     "url": "https://militarnyi.com/en/news/strike-on-the-morozov-plant-drones-damage/",
+     "published": "2026-12-08",
+     "family": "militarnyi",
+     "publisher": "Militarnyi",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-08T13:04:10+02:00"
     }
    ],
    "timeline": [
@@ -19161,7 +20580,7 @@
      }
     }
    ],
-   "revision": 10,
+   "revision": 11,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -19206,6 +20625,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 11,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.448+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Militarnyi."
+    },
     {
      "revision": 10,
      "date": "2026-12-04",
@@ -23904,7 +25329,7 @@
    "countryCode": "MX",
    "scope": "single",
    "review": "auto",
-   "corroboration": "single",
+   "corroboration": "multiple",
    "dateKind": "event",
    "date": "2026-11-29",
    "category": "conflict",
@@ -23915,11 +25340,11 @@
    "lon": null,
    "locationPrecision": "unknown",
    "checkedAt": null,
-   "autoCheckedAt": "2026-12-05",
-   "updatedAt": "2026-12-06T03:41:40+00:00",
-   "summary": "According to Mediafax, drones were reported in Guerrero region, Mexico on 29 Nov 2026. According to Mediafax, citing Filiberto Velázquez: an explosion was reported.",
+   "autoCheckedAt": "2026-12-12",
+   "updatedAt": "2026-12-13",
+   "summary": "According to Mediafax and prensa-latina.cu, drones were reported in Guerrero region, Mexico on 29 Nov 2026. According to Mediafax, citing Filiberto Velázquez: an explosion was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
-   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
    "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
    "windowStart": null,
@@ -23928,7 +25353,8 @@
    "droneTypes": [],
    "claims": [],
    "droneStatusSources": [
-    0
+    0,
+    1
    ],
    "impactStatusSources": [],
    "attributionSources": [],
@@ -23939,6 +25365,33 @@
      "published": "2026-12-05",
      "family": "mediafax",
      "publishedAt": "2026-12-05T22:17:55+00:00"
+    },
+    {
+     "label": "prensa-latina.cu (2026-12-12)",
+     "url": "https://www.prensa-latina.cu/2026/12/12/mexico-reforzo-proteccion-de-sacerdote-tras-ataque-con-drones/",
+     "published": "2026-12-12",
+     "family": "prensa-latina",
+     "publishedAt": "2026-12-12T14:51:39+00:00"
+    },
+    {
+     "label": "Excélsior",
+     "url": "https://www.excelsior.com.mx/nacional/embajadas-ocho-paises-europa-ataque-drones-filiberto-velazquez-florencio-guerrero",
+     "published": "2026-12-11",
+     "family": "excelsior",
+     "publisher": "Excélsior",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-11T20:34:15-06:00"
+    },
+    {
+     "label": "EWTN News",
+     "url": "https://www.ewtnnews.com/es/mundo/america/sacerdote-mexicano-atacado-drones-explosivos",
+     "published": "2026-12-12",
+     "family": "ewtn",
+     "publisher": "EWTN News",
+     "language": "es",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-12T16:18:43.292+00:00"
     }
    ],
    "timeline": [
@@ -23946,6 +25399,11 @@
      "date": "2026-12-05",
      "text": "Mediafax published a report on this incident.",
      "source": 0
+    },
+    {
+     "date": "2026-12-12",
+     "text": "prensa-latina.cu published a report on this incident.",
+     "source": 1
     }
    ],
    "referencePoint": {
@@ -23986,7 +25444,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -24030,6 +25488,24 @@
     }
    ],
    "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.444+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: EWTN News."
+    },
+    {
+     "revision": 5,
+     "date": "2026-12-13",
+     "at": "2026-12-13T03:33:32.438+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Excélsior."
+    },
+    {
+     "revision": 4,
+     "date": "2026-12-12",
+     "at": "2026-12-12T15:29:02.111+00:00",
+     "note": "Updated automatically after the new revision passed the automatic checks. (Source revision 3.)"
+    },
     {
      "revision": 2,
      "date": "2026-12-05",
@@ -130487,13 +131963,13 @@
   },
   {
    "id": "auto-ru-2026-10-10-88cb1f4214",
-   "title": "Drone report in Rostov region, Russia",
+   "title": "Rostov-on-Don drone attack injured six and burned an oil terminal for days",
    "place": "Rostov region",
    "country": "Russia",
    "countryCode": "RU",
    "scope": "single",
-   "review": "auto",
-   "corroboration": "single",
+   "review": "editor",
+   "corroboration": "curated",
    "dateKind": "event",
    "date": "2026-10-10",
    "category": "conflict",
@@ -130503,24 +131979,90 @@
    "lat": null,
    "lon": null,
    "locationPrecision": "unknown",
-   "checkedAt": null,
-   "autoCheckedAt": "2026-10-12",
-   "updatedAt": "2026-11-02T10:56:00+00:00",
-   "summary": "According to Militarnyi, drones were reported in Rostov region, Russia on 10 Oct 2026. According to Current Time: damage was reported to a residential building.",
-   "impact": "According to an official source of an involved party, via Current Time, as of 10 Oct 2026 08:29 UTC+00:00: residential damage, transport infrastructure damage, vessel damage and fire.",
-   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
-   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "checkedAt": "2026-12-12",
+   "autoCheckedAt": null,
+   "updatedAt": "2026-12-12",
+   "summary": "Overnight on 10 October 2026 drones attacked Rostov Oblast. Governor Yuri Slyusar said more than 100 drones were destroyed over the region, six people were injured in Rostov, and several apartment blocks and private houses were damaged. Ukrainian outlet Militarnyi, citing the OSINT outlet ASTRA, reported that a fire at an oil-product loading terminal in Rostov-on-Don burned for several days and was out by 12 October, with at least 7 of its 12 large storage tanks put out of commission. The governor’s statement and the ASTRA account are separate contributions: one covers casualties and housing damage, the other the terminal. The governor mentioned only a fire at warehouse industrial premises and did not name the terminal.",
+   "impact": "The governor reported six injured, two of them in moderate condition in hospital, damage to homes in Rostov, an unoccupied new building in Bataysk and two vessels in Azov with no casualties aboard, and said rail traffic over a bridge was restored. ASTRA, via Militarnyi, reported at least 7 of 12 terminal tanks out of commission; this is an outside assessment, not an official figure.",
+   "evidence": "Two separately produced accounts are cited: the regional governor’s statement on casualties and damage, relayed by Kommersant, and ASTRA’s OSINT assessment of the oil terminal, relayed by Militarnyi and Current Time. Claims are shown as made by the named source; statements by a party to a conflict remain claims. DroneLedger has not independently verified them. Only the city or region named in the reports is shown, never a precise location.",
+   "unknown": "The number of drones that reached Rostov, the terminal’s operator and ownership, the exact extent of fuel loss and the operator and intent of the attack are not established by the sources read. The tank count is an outside OSINT assessment that no Russian official confirmed in these sources.",
    "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
    "windowStart": null,
    "windowEnd": null,
    "windowBasis": null,
    "droneTypes": [],
-   "claims": [],
+   "claims": [
+    {
+     "id": "governor-casualties",
+     "axis": "impact",
+     "statement": "The governor reported six people injured by the drone attack on Rostov Oblast.",
+     "quote": "Шесть человек пострадали при атаке беспилотников на Ростовскую область.",
+     "claimant": "Rostov Oblast governor via Kommersant",
+     "originId": "rostov-governor-20261010",
+     "relay": "direct",
+     "assessment": "supports",
+     "note": "The cited source supports this attributed statement.",
+     "sourceIndex": 1,
+     "quoteCheckedAt": "2026-12-12",
+     "quoteTranslation": {
+      "en": "Six people were injured in the drone attack on Rostov Oblast."
+     }
+    },
+    {
+     "id": "governor-drones",
+     "axis": "drone",
+     "statement": "The governor said more than 100 drones were destroyed over the region overnight.",
+     "quote": "ночью 10 октября над Ростовской областью было уничтожено более 100 беспилотников",
+     "claimant": "Rostov Oblast governor via Kommersant",
+     "originId": "rostov-governor-20261010",
+     "relay": "direct",
+     "assessment": "supports",
+     "note": "The cited source supports this attributed statement.",
+     "sourceIndex": 1,
+     "quoteCheckedAt": "2026-12-12",
+     "quoteTranslation": {
+      "en": "more than 100 drones were destroyed over Rostov Oblast overnight on 10 October"
+     }
+    },
+    {
+     "id": "astra-tanks",
+     "axis": "impact",
+     "statement": "ASTRA analysts said at least 7 of the terminal’s 12 large storage tanks were put out of commission.",
+     "quote": "at least 7 of the terminal’s 12 large storage tanks were put out of commission",
+     "claimant": "ASTRA OSINT analysts via Militarnyi",
+     "originId": "astra-osint-20261012",
+     "relay": "relayed",
+     "assessment": "supports",
+     "note": "The cited source supports this attributed statement.",
+     "sourceIndex": 0,
+     "quoteCheckedAt": "2026-12-12",
+     "quoteTranslation": {
+      "en": "at least 7 of the terminal’s 12 large storage tanks were put out of commission"
+     }
+    },
+    {
+     "id": "astra-fire-out",
+     "axis": "impact",
+     "statement": "ASTRA said the fire at the loading terminal, burning for several days, had been extinguished by 12 October.",
+     "quote": "which had been burning for several days following a drone attack, has been extinguished",
+     "claimant": "ASTRA OSINT analysts via Militarnyi",
+     "originId": "astra-osint-20261012",
+     "relay": "relayed",
+     "assessment": "supports",
+     "note": "The cited source supports this attributed statement.",
+     "sourceIndex": 0,
+     "quoteCheckedAt": "2026-12-12",
+     "quoteTranslation": {
+      "en": "which had been burning for several days following a drone attack, has been extinguished"
+     }
+    }
+   ],
    "droneStatusSources": [
-    0
+    1
    ],
    "impactStatusSources": [
-    2
+    0,
+    1
    ],
    "attributionSources": [],
    "sources": [
@@ -130528,13 +132070,13 @@
      "label": "Militarnyi (2026-10-12)",
      "url": "https://militarnyi.com/en/news/drone-attack-7-tanks-oil-terminal-rostov/",
      "published": "2026-10-12",
-     "family": "militarnyi"
+     "family": "astra-osint-via-militarnyi"
     },
     {
      "label": "Kommersant",
      "url": "https://www.kommersant.ru/doc/9023680",
      "published": "2026-10-10",
-     "family": "rostov-governor",
+     "family": "rostov-regional-government",
      "publisher": "Kommersant",
      "language": "ru",
      "role": "additional reporting",
@@ -130593,8 +132135,18 @@
    ],
    "timeline": [
     {
+     "date": "2026-10-10",
+     "text": "The Rostov governor reported six injured and damage to homes after an overnight drone attack.",
+     "source": 1
+    },
+    {
      "date": "2026-10-12",
      "text": "Militarnyi published a report on this incident.",
+     "source": 0
+    },
+    {
+     "date": "2026-10-12",
+     "text": "ASTRA, via Militarnyi, reported the terminal fire extinguished and at least 7 of 12 tanks out of commission.",
      "source": 0
     }
    ],
@@ -130604,181 +132156,11 @@
     "level": "region",
     "name": "Rostov region"
    },
-   "impactReports": [
-    {
-     "type": "damage_residential",
-     "n": null,
-     "qual": null,
-     "who": {
-      "kind": "role",
-      "id": "party"
-     },
-     "via": "Current Time",
-     "asOf": "2026-10-10T08:29:56Z",
-     "src": 2,
-     "state": "reported"
-    },
-    {
-     "type": "damage_transport",
-     "n": null,
-     "qual": null,
-     "who": {
-      "kind": "role",
-      "id": "party"
-     },
-     "via": "Current Time",
-     "asOf": "2026-10-10T08:29:56Z",
-     "src": 2,
-     "state": "reported"
-    },
-    {
-     "type": "damage_vessel",
-     "n": null,
-     "qual": null,
-     "who": {
-      "kind": "role",
-      "id": "party"
-     },
-     "via": "Current Time",
-     "asOf": "2026-10-10T08:29:56Z",
-     "src": 2,
-     "state": "reported"
-    },
-    {
-     "type": "fire",
-     "n": null,
-     "qual": null,
-     "who": {
-      "kind": "role",
-      "id": "party"
-     },
-     "via": "Current Time",
-     "asOf": "2026-10-10T08:29:56Z",
-     "src": 2,
-     "state": "reported"
-    }
-   ],
+   "impactReports": [],
    "series": [],
    "plainSummary": {},
-   "autoEnrichments": [
-    {
-     "field": "damage_residential",
-     "value": {
-      "n": null,
-      "qual": null
-     },
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "quote": "пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-     "speaker": "Yuri Slyusar, governor",
-     "role": "party",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "check": {
-      "checkedAt": "2026-10-29T07:16:17+00:00",
-      "contentHash": "6f6982ca69c2d4e47fa6298f98942881d74e36dfbee0659627f939fdd31f49a8",
-      "finalUrl": "https://www.currenttime.tv/a/33874095.html",
-      "matchedIn": "article",
-      "robots": "allowed",
-      "digest": "feec8ce737d9d0407a959d81af8a838e88638bdeec68377885352066a696a220"
-     }
-    },
-    {
-     "field": "damage_transport",
-     "value": {
-      "n": null,
-      "qual": null
-     },
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "quote": "пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-     "speaker": "Yuri Slyusar, governor",
-     "role": "party",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "check": {
-      "checkedAt": "2026-10-29T07:16:17+00:00",
-      "contentHash": "6f6982ca69c2d4e47fa6298f98942881d74e36dfbee0659627f939fdd31f49a8",
-      "finalUrl": "https://www.currenttime.tv/a/33874095.html",
-      "matchedIn": "article",
-      "robots": "allowed",
-      "digest": "492b7768df812ae39728b15653f74d776e9902b46f529c03ccff87a1c9e5390d"
-     }
-    },
-    {
-     "field": "damage_vessel",
-     "value": {
-      "n": null,
-      "qual": null
-     },
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "quote": "В Азове, по данным губернатора, повреждены два судна.",
-     "speaker": "Yuri Slyusar, governor",
-     "role": "party",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "check": {
-      "checkedAt": "2026-10-29T07:16:17+00:00",
-      "contentHash": "6f6982ca69c2d4e47fa6298f98942881d74e36dfbee0659627f939fdd31f49a8",
-      "finalUrl": "https://www.currenttime.tv/a/33874095.html",
-      "matchedIn": "article",
-      "robots": "allowed",
-      "digest": "8b0fa80cb8cb867315dd749a0afa9f0707c569dec6a1c668d5839b9d07f8f8b9"
-     }
-    },
-    {
-     "field": "fire",
-     "value": {
-      "n": null,
-      "qual": null
-     },
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "quote": "В Батайске беспилотник попал в незаселенную многоэтажку на территории жилого комплекса, начался пожар.",
-     "speaker": "Yuri Slyusar, governor",
-     "role": "party",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "check": {
-      "checkedAt": "2026-10-29T07:16:17+00:00",
-      "contentHash": "6f6982ca69c2d4e47fa6298f98942881d74e36dfbee0659627f939fdd31f49a8",
-      "finalUrl": "https://www.currenttime.tv/a/33874095.html",
-      "matchedIn": "article",
-      "robots": "allowed",
-      "digest": "692d9a836a3e3261a8fa4c7ecf418a75ca90d968d1754270c95279761ace6a9d"
-     }
-    },
-    {
-     "field": "eventFacts",
-     "value": {
-      "kind": "damage_material",
-      "sourceIndex": 2,
-      "support": "В ночь на 10 октября в результате атаки беспилотников в Ростове-на-Дону пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-      "frame": {
-       "place": "Ростовской области",
-       "date": "10 октября"
-      },
-      "object": "residential_building"
-     },
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "quote": "В ночь на 10 октября в результате атаки беспилотников в Ростове-на-Дону пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-     "speaker": "Current Time",
-     "role": "publisher",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "check": {
-      "checkedAt": "2026-11-02T10:56:00+00:00",
-      "contentHash": "abfc0049ad2c2a956c260c05f5f50ccb4f19e4d266dd4720ff8c2b992cc6e6a5",
-      "finalUrl": "https://www.currenttime.tv/a/33874095.html",
-      "matchedIn": "article",
-      "robots": "allowed",
-      "digest": "30f403d764801c1fed2b2d2c7153df2704e35270a39db73c4d17f31f926defd4"
-     }
-    }
-   ],
-   "revision": 11,
+   "autoEnrichments": [],
+   "revision": 12,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -130802,27 +132184,14 @@
    "assessment_droneType_level": null,
    "assessment_droneType_range_low": null,
    "assessment_droneType_range_high": null,
-   "eventFacts": [
-    {
-     "kind": "damage_material",
-     "sourceIndex": 2,
-     "support": "В ночь на 10 октября в результате атаки беспилотников в Ростове-на-Дону пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-     "frame": {
-      "place": "Ростовской области",
-      "date": "10 октября"
-     },
-     "object": "residential_building",
-     "quote": "В ночь на 10 октября в результате атаки беспилотников в Ростове-на-Дону пострадали шесть человек, повреждены многоквартирные и частные дома, а также железнодорожный мост.",
-     "speaker": "Current Time",
-     "role": "publisher",
-     "sourceUrl": "https://www.currenttime.tv/a/33874095.html",
-     "asOf": "2026-10-10T08:29:56Z",
-     "method": "ai-assisted-source-check",
-     "eventScope": "same-incident",
-     "checkedAt": "2026-11-02T10:56:00+00:00"
-    }
-   ],
+   "eventFacts": [],
    "history": [
+    {
+     "revision": 12,
+     "date": "2026-12-12",
+     "at": "2026-12-12T15:58:42.389+00:00",
+     "note": "Added the governor’s casualty and damage statement and ASTRA’s assessment of the oil terminal fire, with source-bound quotes."
+    },
     {
      "revision": 11,
      "date": "2026-11-02",
