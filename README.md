@@ -10,6 +10,64 @@ This repository is a copy of the public exports on droneincidents.com and is upd
 Archived snapshots with a DOI are on Zenodo: [10.5281/zenodo.23345422](https://doi.org/10.5281/zenodo.23345422)
 (concept DOI; it always resolves to the latest version).
 
+## Reproduce a dossier correction
+
+[NewBegin-gif/droneledger-data](https://github.com/NewBegin-gif/droneledger-data)
+contains versioned snapshots with a package manifest.
+[droneincidents/dataset](https://github.com/droneincidents/dataset) mirrors the
+current public exports. Pin the Git commit you use. Each checkout has its own source
+release and file hashes.
+
+Run from the root of either checkout with Python 3 and curl. This checks the snapshot
+against its manifest, or the mirror against the checked-out commit and its release marker.
+The join matches the published dossier revision (including its public history) to the
+recorded correction by ID and revision.
+
+```sh
+curl -fsSL https://droneincidents.com/api/v1/corrections.json -o corrections.json &&
+python3 - <<'PYTHON'
+import hashlib
+import json
+import subprocess
+from pathlib import Path
+
+if Path("MANIFEST.json").is_file():
+    manifest = json.loads(Path("MANIFEST.json").read_bytes())
+    raw = Path("incidents.json").read_bytes()
+    if hashlib.sha256(raw).hexdigest() != manifest["sha256"]["incidents.json"]:
+        raise SystemExit("Snapshot SHA-256 mismatch")
+    release = manifest["release"]
+else:
+    def git(*args):
+        return subprocess.check_output(["git", *args], text=True).strip()
+
+    path = "data/incidents.json"
+    raw = Path(path).read_bytes()
+    actual = subprocess.check_output(["git", "hash-object", "--stdin"], input=raw).decode().strip()
+    if actual != git("rev-parse", "HEAD:" + path):
+        raise SystemExit("Mirror Git blob hash mismatch")
+    release = json.loads(git("show", "HEAD:data/STATUS.json"))["sourceRelease"]
+
+data = json.loads(raw)
+if data["release"] != release:
+    raise SystemExit("Source release mismatch")
+
+dossier_id, revision = "seoul-airports-drone-response-2022-12-26", 4
+dossier = next(d for d in data["incidents"] if d["id"] == dossier_id)
+if revision != dossier["revision"] and not any(h["revision"] == revision for h in dossier["history"]):
+    raise SystemExit("Choose a checkout with this published revision")
+
+entries = json.loads(Path("corrections.json").read_bytes())["entries"]
+match, = [row for row in entries
+          if (row["objectId"], row["revision"], row["objectType"], row["kind"])
+          == (dossier["id"], revision, "incident", "correction")]
+print(match["correctionId"])
+PYTHON
+```
+
+Expected: `DL-C-seoul-airports-drone-response-2022-12-26-r4`.
+[Read the correction](https://droneincidents.com/track-record/#DL-C-seoul-airports-drone-response-2022-12-26-r4).
+
 ## Files
 
 | File | Contents |
