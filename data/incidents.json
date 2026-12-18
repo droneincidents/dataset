@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T04:05:16+00:00",
- "release": "20261217T040525314414-557061",
+ "generated": "2026-12-18T05:04:23+00:00",
+ "release": "20261218T050427677776-743a7f",
  "coverage": "Curated archive; not a complete or live record.",
  "license": {
   "name": "CC BY 4.0",
@@ -9,6 +9,890 @@
   "excludes": "Quoted source passages and linked articles remain the copyright of their publishers; they are included as short quotations for verification. Linked media and satellite images remain the rights holders' property; no image or video licence is granted by this dataset. Fonts (SIL OFL) and map data (Natural Earth, public domain) keep their own terms. City and region names in automatically published dossiers are checked against GeoNames (geonames.org, CC BY 4.0). Drone drawings and animations are schematic illustrations of a type, not evidence about any incident."
  },
  "incidents": [
+  {
+   "id": "auto-ua-2026-12-17-fe8ec5d51a",
+   "title": "Drone report in Dnipro, Ukraine",
+   "place": "Dnipro",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-18",
+   "updatedAt": "2026-12-18",
+   "summary": "According to a cited source (reported by Kyiv Post), drones were reported in Dnipro, Ukraine on 17 December 2026.",
+   "impact": "According to an official source of an involved party, via Kyiv Post, as of 18 Dec 2026 01:18 UTC+02:00: civilian infrastructure damage, residential damage and fire.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Kyiv Post (2026-12-18)",
+     "url": "https://www.kyivpost.com/post/93299",
+     "published": "2026-12-18",
+     "family": "kyivpost",
+     "publishedAt": "2026-12-18T01:18:50+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "text": "Kyiv Post published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 48.47,
+    "lon": 35.04,
+    "level": "city",
+    "name": "Dnipro"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-18T01:18:50+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_civilian_infrastructure",
+     "via": "Kyiv Post",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-18T01:18:50+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "Kyiv Post",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-18T01:18:50+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "fire",
+     "via": "Kyiv Post",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-18",
+     "at": "2026-12-18T00:26:45.897+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ua-2026-12-17-f06ecf9750",
+   "title": "Drone report in Ternopil region, Ukraine",
+   "place": "Ternopil region",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "inconclusive",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-18",
+   "summary": "According to Ukrainska Pravda, drones were reported in Ternopil region, Ukraine on 17 December 2026.",
+   "impact": "According to an official source of an involved party, via Ukrainska Pravda, as of 17 Dec 2026 12:33 UTC+02:00: civilian infrastructure damage, residential damage and contested report of fire; no number endorsed.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Ukrainska Pravda (2026-12-17)",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068176/",
+     "published": "2026-12-17",
+     "family": "pravda",
+     "publishedAt": "2026-12-17T12:33:00+02:00"
+    },
+    {
+     "label": "Espreso Zahid",
+     "url": "https://zahid.espreso.tv/novyny-ternopilschyny-na-ternopilshchini-rosiyskiy-bezpilotnik-vluchiv-na-teritoriyu-dityachogo-sadka",
+     "published": "2026-12-17",
+     "family": "espreso",
+     "publisher": "Espreso Zahid",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-17T14:45:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Ukrainska Pravda published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 49.55,
+    "lon": 25.59,
+    "level": "region",
+    "name": "Ternopil region"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-17T12:33:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_civilian_infrastructure",
+     "via": "Ukrainska Pravda",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-17T12:33:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "Ukrainska Pravda",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-17T12:33:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "contested",
+     "type": "fire",
+     "via": "Ukrainska Pravda",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-18",
+     "at": "2026-12-18T03:39:35.608+00:00",
+     "note": "Espreso Zahid reported damage to a preschool and nearby homes in Ternopil Oblast. Added: Espreso Zahid."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T12:33:25.595+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ua-2026-12-17-ab2105e723",
+   "title": "Drone report in Zaporizhzhia region, Ukraine",
+   "place": "Zaporizhzhia region",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "multiple",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-17",
+   "summary": "According to Espreso, drones were reported in Zaporizhzhia region, Ukraine on 17 December 2026. According to a cited source (reported by UNIAN), drones were reported in Zaporizhzhia region, Ukraine on 17 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0,
+    1
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Espreso (2026-12-17)",
+     "url": "https://espreso.tv/viyna-z-rosiyeyu-ikh-mayzhe-ne-chuti-zaporizhzhya-atakuvali-droni-nezvichaynoi-formi",
+     "published": "2026-12-17",
+     "family": "espreso",
+     "publishedAt": "2026-12-17T19:54:00+02:00"
+    },
+    {
+     "label": "UNIAN (2026-12-17)",
+     "url": "https://www.unian.ua/weapons/zaporizhzhya-atakuvali-droni-nezvichnoji-formi-shcho-vidomo-pro-tihi-bezpilotniki-13594827.html",
+     "published": "2026-12-17",
+     "family": "unian",
+     "publishedAt": "2026-12-17T21:38:45+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Espreso published a report on this incident.",
+     "source": 0
+    },
+    {
+     "date": "2026-12-17",
+     "text": "UNIAN published a report on this incident.",
+     "source": 1
+    }
+   ],
+   "referencePoint": {
+    "lat": 47.85,
+    "lon": 35.12,
+    "level": "region",
+    "name": "Zaporizhzhia region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 4,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-17",
+     "at": "2026-12-17T20:28:10.889+00:00",
+     "note": "Updated automatically after the new revision passed the automatic checks. (Source revision 3.)"
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T18:32:49.585+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ua-2026-12-17-4638dd082e",
+   "title": "Drone report in Kherson region, Ukraine",
+   "place": "Kherson region",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-17",
+   "summary": "According to a cited source (reported by Ukrinform), drones were reported in Kherson region, Ukraine on 17 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Ukrinform (2026-12-17)",
+     "url": "https://www.ukrinform.ua/rubric-regions/4196438-na-hersonsini-cerez-ataki-rosijskih-droniv-za-den-postrazdali-troe-ludej.html",
+     "published": "2026-12-17",
+     "family": "ukrinform",
+     "publishedAt": "2026-12-17T18:13:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "Ukrinform published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 46.64,
+    "lon": 32.61,
+    "level": "region",
+    "name": "Kherson region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T16:27:57.092+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-undated-6b45a3d9cc",
+   "title": "Drone report in Voronezh Oblast, Russia",
+   "place": "Voronezh Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "statement",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-18",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Voronezh Oblast, Russia between the evening of 16 Dec 2026 and the morning of 17 Dec 2026.",
+   "impact": "According to an official source of an involved party, via REN TV, as of 17 Dec 2026 08:52 UTC+03:00: residential damage.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": "2026-12-16",
+   "windowEnd": "2026-12-17",
+   "windowBasis": "source-relative-evening-night",
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "REN TV (2026-12-17)",
+     "url": "https://ren.tv/news/proisshestviia/1484963-ataki-ukrainskikh-bpla-na-rossiiskie-regiony-glavnoe-za-17-dekabria",
+     "published": "2026-12-17",
+     "family": "ren",
+     "publishedAt": "2026-12-17T08:52:22+03:00"
+    },
+    {
+     "label": "Kommersant",
+     "url": "https://www.kommersant.ru/doc/9187144",
+     "published": "2026-12-17",
+     "family": "kommersant",
+     "publisher": "Kommersant",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-17T07:31:35Z"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "REN TV published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 51.67,
+    "lon": 39.19,
+    "level": "region",
+    "name": "Voronezh Oblast"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-17T08:52:22+03:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "REN TV",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-18",
+     "at": "2026-12-18T03:39:36.101+00:00",
+     "note": "Kommersant included Voronezh Oblast in its report on the night of 16 to 17 December. Added: Kommersant."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T10:28:11.404+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-2026-12-17-b9eab5c83c",
+   "title": "Drone report in Rostov region, Russia",
+   "place": "Rostov region",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-17",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Rostov region, Russia on 17 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "REN TV (2026-12-17)",
+     "url": "https://ren.tv/news/proisshestviia/1484963-ataki-ukrainskikh-bpla-na-rossiiskie-regiony-glavnoe-za-17-dekabria",
+     "published": "2026-12-17",
+     "family": "ren",
+     "publishedAt": "2026-12-17T08:52:22+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "REN TV published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 47.22,
+    "lon": 39.71,
+    "level": "region",
+    "name": "Rostov region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T10:27:15.587+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ru-2026-12-17-7f84cc57cb",
+   "title": "Drone report in Ryazan Oblast, Russia",
+   "place": "Ryazan Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-17",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-18",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Ryazan Oblast, Russia on 17 December 2026.",
+   "impact": "According to an official source of an involved party, via REN TV, as of 17 Dec 2026 07:24 UTC+03:00: residential damage and fire.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "REN TV (2026-12-17)",
+     "url": "https://ren.tv/news/proisshestviia/1484959-piat-chelovek-postradali-pri-atake-bpla-v-riazanskoi-oblasti",
+     "published": "2026-12-17",
+     "family": "ren",
+     "publishedAt": "2026-12-17T07:24:50+03:00"
+    },
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/russia/1136170",
+     "published": "2026-12-17",
+     "family": "interfax",
+     "publisher": "Interfax",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-17T10:24+03:00"
+    },
+    {
+     "label": "Life.ru",
+     "url": "https://life.ru/p/malkov-pri-atake-bpla-na-ryazan-17-dekabrya-postradali-pyat-chelovek",
+     "published": "2026-12-17",
+     "family": "life",
+     "publisher": "Life.ru",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-17T07:24:35+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "text": "REN TV published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 54.63,
+    "lon": 39.7,
+    "level": "region",
+    "name": "Ryazan Oblast"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-17T07:24:50+03:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "REN TV",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-17T07:24:50+03:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "fire",
+     "via": "REN TV",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 6,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-18",
+     "at": "2026-12-18T03:39:35.106+00:00",
+     "note": "Life.ru reported on injuries and damage to homes in Ryazan Oblast. Added: Life.ru."
+    },
+    {
+     "revision": 4,
+     "date": "2026-12-17",
+     "at": "2026-12-17T15:36:39.692+00:00",
+     "note": "Reviewed additional coverage of the incident. Added: Interfax."
+    },
+    {
+     "revision": 3,
+     "date": "2026-12-17",
+     "at": "2026-12-17T10:27:35.500+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
   {
    "id": "auto-ua-2026-12-16-8c1cc0025b",
    "title": "Drone report in Kropyvnytskyi, Ukraine",
@@ -180,7 +1064,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-16",
-   "updatedAt": "2026-12-16",
+   "updatedAt": "2026-12-17",
    "summary": "According to a cited source (reported by Glavcom), drones were reported in Lubny, Ukraine on 16 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -203,6 +1087,26 @@
      "published": "2026-12-16",
      "family": "glavcom",
      "publishedAt": "2026-12-16T22:57:00+02:00"
+    },
+    {
+     "label": "Zmist",
+     "url": "https://zmist.pl.ua/news/dron-vluchyv-v-avto-u-lubenskomu-rajoni-dvoye-zagyblyh/",
+     "published": "2026-12-16",
+     "family": "zmist",
+     "publisher": "Zmist",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-16T18:55:25+00:00"
+    },
+    {
+     "label": "OBOZ.UA",
+     "url": "https://war.obozrevatel.com/ukr/section-war/news-rosiyskyy-dron-vluchyv-u-avtomobil-na-poltavshchyni-dvoye-lyudey-zahynuly-usi-podrobytsi-16-12-2026.html",
+     "published": "2026-12-16",
+     "family": "obozrevatel",
+     "publisher": "OBOZ.UA",
+     "language": "uk",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-16T23:40:09+02:00"
     }
    ],
    "timeline": [
@@ -222,7 +1126,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -248,6 +1152,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-17",
+     "at": "2026-12-17T15:36:39.180+00:00",
+     "note": "Reviewed additional coverage of the incident. Added: OBOZ.UA, Zmist."
+    },
     {
      "revision": 2,
      "date": "2026-12-16",
@@ -588,6 +1498,101 @@
      "revision": 2,
      "date": "2026-12-16",
      "at": "2026-12-16T12:31:11.885+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-iq-2026-12-16-9bcaff4af9",
+   "title": "Drone report in Muthanna region, Iraq",
+   "place": "Muthanna region",
+   "country": "Iraq",
+   "countryCode": "IQ",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-16",
+   "category": "public-safety",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-17",
+   "updatedAt": "2026-12-17",
+   "summary": "According to a cited source (reported by xinhuanet.com), drones were reported in Muthanna region, Iraq on 16 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "xinhuanet.com (2026-12-16)",
+     "url": "https://arabic.xinhuanet.com/20261217/1eaa675290e5454f8133504ba0dffc1c/c.html",
+     "published": "2026-12-16",
+     "family": "xinhuanet"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "text": "xinhuanet.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 31.33,
+    "lon": 45.29,
+    "level": "region",
+    "name": "Muthanna region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-17",
+     "at": "2026-12-17T16:27:59.705+00:00",
      "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
     }
    ]
