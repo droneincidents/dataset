@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24T04:52:15+00:00",
- "release": "20261224T045222837046-255f8d",
+ "generated": "2026-12-25T03:44:36+00:00",
+ "release": "20261225T034444780066-3c4f30",
  "coverage": "Curated archive; not a complete or live record.",
  "license": {
   "name": "CC BY 4.0",
@@ -9,6 +9,619 @@
   "excludes": "Quoted source passages and linked articles remain the copyright of their publishers; they are included as short quotations for verification. Linked media and satellite images remain the rights holders' property; no image or video licence is granted by this dataset. Fonts (SIL OFL) and map data (Natural Earth, public domain) keep their own terms. City and region names in automatically published dossiers are checked against GeoNames (geonames.org, CC BY 4.0). Drone drawings and animations are schematic illustrations of a type, not evidence about any incident."
  },
  "incidents": [
+  {
+   "id": "auto-ru-undated-203db92e23",
+   "title": "Drone report in Kursk Oblast, Russia",
+   "place": "Kursk Oblast",
+   "country": "Russia",
+   "countryCode": "RU",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "statement",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Rossiyskaya Gazeta), drones were reported in Kursk Oblast, Russia during the reporting window 23 Dec 2026–24 Dec 2026. According to an official source of an involved party (reported by Rossiyskaya Gazeta), a shoot-down or interception was reported.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": "2026-12-23",
+   "windowEnd": "2026-12-24",
+   "windowBasis": "source-relative-24h",
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Rossiyskaya Gazeta (2026-12-24)",
+     "url": "https://rg.ru/2026/12/24/reg-cfo/dvoe-pogibli-chetvero-raneny-bolee-350-bpla-itogi-atak-vsu-na-cfo-za-sutki.html",
+     "published": "2026-12-24",
+     "family": "rg",
+     "publishedAt": "2026-12-24T10:30:00+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Rossiyskaya Gazeta published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 51.73,
+    "lon": 36.18,
+    "level": "region",
+    "name": "Kursk Oblast"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-24",
+     "at": "2026-12-24T10:42:51.384+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-pk-2026-12-24-5fcb2d8984",
+   "title": "Drone report in Peshawar, Pakistan",
+   "place": "Peshawar",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to humenglish.com, drones were reported in Peshawar, Pakistan on 24 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "humenglish.com (2026-12-24)",
+     "url": "https://www.humenglish.com/news/1001188/suspected-drone-strike-kills-two-minor-girls-injures-four-in-peshawar",
+     "published": "2026-12-24",
+     "family": "humenglish",
+     "publishedAt": "2026-12-24T15:23:26+05:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "humenglish.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 34.01,
+    "lon": 71.58,
+    "level": "city",
+    "name": "Peshawar"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-24",
+     "at": "2026-12-24T12:43:31.012+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-pk-2026-12-24-0536b2fd31",
+   "title": "Drone report in Khyber Pakhtunkhwa region, Pakistan",
+   "place": "Khyber Pakhtunkhwa region",
+   "country": "Pakistan",
+   "countryCode": "PK",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-25",
+   "updatedAt": "2026-12-25",
+   "summary": "According to a cited source (reported by Afghanistan International), drones were reported in Khyber Pakhtunkhwa region, Pakistan on 24 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Afghanistan International (2026-12-24)",
+     "url": "https://www.afintl.com/202612249599",
+     "published": "2026-12-24",
+     "family": "afintl",
+     "publishedAt": "2026-12-24T14:25:21.409Z"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Afghanistan International published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 34.01,
+    "lon": 71.58,
+    "level": "region",
+    "name": "Khyber Pakhtunkhwa region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-25",
+     "at": "2026-12-25T03:27:42.991+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-kw-2026-12-24-10b9bb96e0",
+   "title": "Drone report in Kuwait",
+   "place": "Kuwait",
+   "country": "Kuwait",
+   "countryCode": "KW",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "country",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by townhall.com), drones were reported in Kuwait on 24 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "townhall.com (2026-12-24)",
+     "url": "https://townhall.com/news/cameron-arcand/2026/12/24/iran-strikes-kuwait-again-in-hostile-christmas-eve-drone-attacks-n2688670",
+     "published": "2026-12-24",
+     "family": "townhall",
+     "publishedAt": "2026-12-24T12:50:26-05:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "townhall.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 29.41,
+    "lon": 47.31,
+    "level": "country",
+    "name": "Kuwait"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-24",
+     "at": "2026-12-24T19:44:22.790+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ir-2026-12-24-8bef97b3b4",
+   "title": "Drone report in Jask, Iran",
+   "place": "Jask",
+   "country": "Iran",
+   "countryCode": "IR",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source, drones were reported in Jask, Iran on 24 December 2026. According to an official source of an involved party, a shoot-down or interception was reported.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [
+    {
+     "asReported": "mq-9",
+     "type": "mq-9-reaper",
+     "count": null,
+     "countMetric": null,
+     "sourceIndex": 0
+    }
+   ],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Youm7 (2026-12-24)",
+     "url": "https://www.youm7.com/story/2026/12/24/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%89-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%89-%D9%82%D9%88%D8%A7%D8%AA%D9%86%D8%A7-%D8%AF%D9%85%D8%B1%D8%AA-%D9%82%D8%B7%D8%B9%D8%A9-%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A8%D9%87%D8%B1%D9%85%D8%B2/7666824",
+     "published": "2026-12-24",
+     "family": "youm7",
+     "publishedAt": "2026-12-24T09:35:39Z"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Youm7 published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 25.65,
+    "lon": 57.78,
+    "level": "city",
+    "name": "Jask"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-24",
+     "at": "2026-12-24T19:44:16.699+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-iq-2026-12-24-c045a88f26",
+   "title": "Drone report in Babil region, Iraq",
+   "place": "Babil region",
+   "country": "Iraq",
+   "countryCode": "IQ",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-25",
+   "updatedAt": "2026-12-25",
+   "summary": "According to Kommersant, drones were reported in Babil region, Iraq on 24 December 2026.",
+   "impact": "According to Kommersant, as of 24 Dec 2026 20:34 UTC+00:00: vehicle damage and at least 5 people killed.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Kommersant (2026-12-24)",
+     "url": "https://www.kommersant.ru/doc/9208548",
+     "published": "2026-12-24",
+     "family": "kommersant",
+     "publishedAt": "2026-12-24T20:34:56Z"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-24",
+     "text": "Kommersant published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 32.46,
+    "lon": 44.42,
+    "level": "region",
+    "name": "Babil region"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-24T20:34:56Z",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_vehicle",
+     "via": "Kommersant",
+     "who": {
+      "kind": "outlet",
+      "name": "Kommersant"
+     }
+    },
+    {
+     "asOf": "2026-12-24T20:34:56Z",
+     "n": 5,
+     "qual": "gte",
+     "src": 0,
+     "state": "reported",
+     "type": "killed",
+     "via": "Kommersant",
+     "who": {
+      "kind": "outlet",
+      "name": "Kommersant"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-25",
+     "at": "2026-12-25T00:26:35.717+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
   {
    "id": "auto-ua-2026-12-23-85b17f7df9",
    "title": "Drone report in Kyiv, Ukraine",
@@ -29,7 +642,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-24",
    "summary": "According to 自由時報 (Liberty Times), drones were reported in Kyiv, Ukraine on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -71,7 +684,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 9,
+   "revision": 16,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -97,6 +710,18 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 16,
+     "date": "2026-12-24",
+     "at": "2026-12-24T20:48:45.774+00:00",
+     "note": "Source evidence updated after an AI-assisted check. The source list of this version shows which sources it uses."
+    },
+    {
+     "revision": 13,
+     "date": "2026-12-24",
+     "at": "2026-12-24T13:28:46.187+00:00",
+     "note": "Updated automatically after the new revision passed the automatic checks. (Source revision 12.)"
+    },
     {
      "revision": 9,
      "date": "2026-12-24",
@@ -208,7 +833,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -234,6 +859,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T05:42:52.605+00:00",
+     "note": "Source evidence updated after an AI-assisted check. The source list of this version shows which sources it uses."
+    },
     {
      "revision": 2,
      "date": "2026-12-24",
@@ -262,8 +893,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-23",
-   "updatedAt": "2026-12-23",
-   "summary": "According to a cited source (reported by Life), drones were reported in Oryol oblast, Russia between the evening of 22 Dec 2026 and the morning of 23 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Life), drones were reported in Oryol oblast, Russia between the evening of 22 Dec 2026 and the morning of 23 Dec 2026. According to an official source of an involved party (reported by Life), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -285,6 +916,16 @@
      "published": "2026-12-23",
      "family": "life",
      "publishedAt": "2026-12-23T12:27:51+03:00"
+    },
+    {
+     "label": "Interfax",
+     "url": "https://www.interfax.ru/russia/1138391",
+     "published": "2026-12-23",
+     "family": "interfax",
+     "publisher": "Interfax",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T10:45+03:00"
     }
    ],
    "timeline": [
@@ -304,7 +945,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -330,6 +971,18 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:04.045+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:04.286+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Interfax."
+    },
     {
      "revision": 2,
      "date": "2026-12-23",
@@ -357,7 +1010,7 @@
    "lon": null,
    "locationPrecision": "unknown",
    "checkedAt": null,
-   "autoCheckedAt": "2026-12-23",
+   "autoCheckedAt": "2026-12-24",
    "updatedAt": "2026-12-23",
    "summary": "According to a cited source (reported by Interfax), drones were reported in Rostov-on-Don, Russia on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
@@ -400,7 +1053,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -426,6 +1079,18 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T14:42:26.921+00:00",
+     "note": "Source evidence updated after an AI-assisted check. The source list of this version shows which sources it uses."
+    },
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T05:42:52.079+00:00",
+     "note": "Source evidence updated after an AI-assisted check. The source list of this version shows which sources it uses."
+    },
     {
      "revision": 2,
      "date": "2026-12-23",
@@ -454,8 +1119,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-23",
-   "updatedAt": "2026-12-23",
-   "summary": "According to a cited source (reported by REN TV), drones were reported in Tula Oblast, Russia on 23 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Tula Oblast, Russia on 23 December 2026. According to an official source of an involved party (reported by REN TV), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -496,7 +1161,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -522,6 +1187,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:04.027+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-23",
@@ -762,7 +1433,7 @@
    "countryCode": "MD",
    "scope": "single",
    "review": "auto",
-   "corroboration": "single",
+   "corroboration": "multiple",
    "dateKind": "event",
    "date": "2026-12-23",
    "category": "conflict",
@@ -773,11 +1444,11 @@
    "lon": null,
    "locationPrecision": "unknown",
    "checkedAt": null,
-   "autoCheckedAt": "2026-12-23",
-   "updatedAt": "2026-12-23",
-   "summary": "According to Moldova 1, drones were reported in Soroca District, Moldova on 23 December 2026.",
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Moldova 1, drones were reported in Soroca District, Moldova on 23 December 2026. According to Ukrainska Pravda, drones were reported in Soroca District, Moldova on 23 December 2026. According to TV8, drones were reported in Soroca District, Moldova on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
-   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "evidence": "Automatically compiled and published from 3 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
    "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
    "windowStart": null,
@@ -786,7 +1457,9 @@
    "droneTypes": [],
    "claims": [],
    "droneStatusSources": [
-    0
+    0,
+    1,
+    2
    ],
    "impactStatusSources": [],
    "attributionSources": [],
@@ -797,6 +1470,20 @@
      "published": "2026-12-23",
      "family": "moldova1",
      "publishedAt": "2026-12-23T14:06:26Z"
+    },
+    {
+     "label": "Ukrainska Pravda (2026-12-23)",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069206/",
+     "published": "2026-12-23",
+     "family": "pravda",
+     "publishedAt": "2026-12-23T22:20:00+02:00"
+    },
+    {
+     "label": "TV8 (2026-12-24)",
+     "url": "https://tv8.md/2026/12/24/video-noi-detalii-despre-drona-cazuta-la-soroca-incarcatura-exploziva-avea-circa-90-de-kilograme/315054",
+     "published": "2026-12-24",
+     "family": "tv8",
+     "publishedAt": "2026-12-24T09:52:39.000Z"
     }
    ],
    "timeline": [
@@ -804,6 +1491,16 @@
      "date": "2026-12-23",
      "text": "Moldova 1 published a report on this incident.",
      "source": 0
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Ukrainska Pravda published a report on this incident.",
+     "source": 1
+    },
+    {
+     "date": "2026-12-24",
+     "text": "TV8 published a report on this incident.",
+     "source": 2
     }
    ],
    "referencePoint": {
@@ -816,7 +1513,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -842,6 +1539,18 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T12:46:07.540+00:00",
+     "note": "Updated automatically after the new revision passed the automatic checks. (Source revision 5.)"
+    },
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T10:46:11.994+00:00",
+     "note": "Updated automatically after the new revision passed the automatic checks. (Source revision 3.)"
+    },
     {
      "revision": 2,
      "date": "2026-12-23",
@@ -967,10 +1676,10 @@
    "checkedAt": "2026-12-24",
    "autoCheckedAt": null,
    "updatedAt": "2026-12-24",
-   "summary": "Finnish Air Force F/A-18 Hornets shot down an object, likely a drone, over central Finland on 23 December 2026. It had crossed the eastern border at 11:18 local time and came down in the Havukkamäki area, about 20 km northeast of Pihtipudas. The Finnish Defence Forces say it was either a drone or a missile; the type has not been confirmed.",
+   "summary": "Finnish Air Force F/A-18 Hornets shot down an object, likely a drone, over central Finland on 23 December 2026. It had crossed the eastern border at 11:18 local time and came down in the Havukkamäki area, about 20 km northeast of Pihtipudas. Police found the object early on 24 December. The Finnish Defence Forces say it was either a drone or a missile; the type has not been confirmed.",
    "impact": "The cited sources report no injuries or damage on the ground. Finnish authorities closed off the area where the object came down and asked the public to stay away. The Defence Forces said they had detected no other targets.",
    "evidence": "The shoot-down is stated by the Finnish Air Force and the Finnish Defence Forces and reported by Yle, Tagesschau, SVT and NOS. All of these rest on the Finnish military's own account. Sources differ on two points. Time: the Air Force and Yle give 11:55, while the Defence Forces update gives both 11:53 and 11:55. Region: the Air Force places Havukkamäki in Northern Ostrobothnia, while Yle and NOS describe the event as over Central Finland.",
-   "unknown": "Whether the object was a drone or a missile, who launched it, whether it carried explosives and why it entered Finnish airspace are not established. The Border Guard is investigating a suspected territorial violation and said more information would follow on 24 December.",
+   "unknown": "Whether the object was a drone or a missile, who launched it, whether it carried explosives and why it entered Finnish airspace are not established. The Border Guard is investigating a suspected territorial violation. Pieces found on the ground are being made safe and analysed to identify the object.",
    "attribution": "No party has been officially named. Finnish authorities say the object came from the east and that its origin is under investigation. European Pravda, citing Helsingin Sanomat, reports that an unnamed official source described a Ukrainian origin as the investigation's starting assumption, not a conclusion.",
    "windowStart": null,
    "windowEnd": null,
@@ -1060,6 +1769,20 @@
      "sourceIndex": 7,
      "quoteCheckedAt": "2026-12-24",
      "quoteTranslation": {}
+    },
+    {
+     "id": "object-found-police",
+     "axis": "context",
+     "statement": "Oulu police told Yle that the object was found during the night, at 03:43 on 24 December.",
+     "quote": "Kohde löytyi viime yönä kello 03.43",
+     "claimant": "Oulu police via Yle",
+     "originId": "oulu-police-2026-12-24",
+     "relay": "relayed",
+     "assessment": "context",
+     "note": "The find does not settle whether it was a drone or a missile.",
+     "sourceIndex": 10,
+     "quoteCheckedAt": "2026-12-24",
+     "quoteTranslation": {}
     }
    ],
    "droneStatusSources": [
@@ -1144,6 +1867,35 @@
      "publisher": "European Pravda",
      "language": "uk",
      "publishedAt": "2026-12-23T21:52:23+02:00"
+    },
+    {
+     "label": "Helsingin Sanomat",
+     "url": "https://www.hs.fi/politiikka/art-2000012501003.html",
+     "published": "2026-12-23",
+     "family": "helsingin-sanomat",
+     "publisher": "Helsingin Sanomat",
+     "language": "fi",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T17:11:00.000+02:00"
+    },
+    {
+     "label": "Iltalehti",
+     "url": "https://www.iltalehti.fi/politiikka/a/bffe2789-50c4-410d-a317-28b4243e8265",
+     "published": "2026-12-23",
+     "family": "iltalehti",
+     "publisher": "Iltalehti",
+     "language": "fi",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T18:26:29+02:00"
+    },
+    {
+     "label": "Yle: the object shot down in Pyhäjärvi has been found",
+     "url": "https://yle.fi/a/74-20263911",
+     "published": "2026-12-24",
+     "family": "yle",
+     "publisher": "Yle",
+     "language": "fi",
+     "publishedAt": "2026-12-24T14:47:29+02:00"
     }
    ],
    "timeline": [
@@ -1161,6 +1913,11 @@
      "date": "2026-12-23",
      "text": "The Border Guard opens a preliminary investigation into a suspected territorial violation.",
      "source": 5
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Police find the object at 03:43, in the area where they had been searching, Oulu police tell Yle.",
+     "source": 10
     }
    ],
    "referencePoint": null,
@@ -1168,7 +1925,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 5,
+   "revision": 8,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1194,6 +1951,24 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 8,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:40:51.404+00:00",
+     "note": "Update: police found the object on 24 December. Its type and origin are still under investigation."
+    },
+    {
+     "revision": 7,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:03.187+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Iltalehti."
+    },
+    {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:03.006+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Helsingin Sanomat."
+    },
     {
      "revision": 5,
      "date": "2026-12-24",
@@ -1524,6 +2299,102 @@
    ]
   },
   {
+   "id": "auto-ua-2026-12-22-5f3640a748",
+   "title": "Drone report in Henichesk, Ukraine",
+   "place": "Henichesk",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-22",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-24",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by ntv.ru), drones were reported in Henichesk, Ukraine on 22 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "ntv.ru (2026-12-22)",
+     "url": "https://www.ntv.ru/novosti/3028565",
+     "published": "2026-12-22",
+     "family": "ntv",
+     "publishedAt": "2026-12-22T08:33:00+03:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "text": "ntv.ru published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 46.17,
+    "lon": 34.81,
+    "level": "city",
+    "name": "Henichesk"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-24",
+     "at": "2026-12-24T06:28:39.595+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
    "id": "auto-ru-undated-84255341bc",
    "title": "Drone report in Belgorod Oblast, Russia",
    "place": "Belgorod Oblast",
@@ -1544,7 +2415,7 @@
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
    "updatedAt": "2026-12-24",
-   "summary": "According to a cited source (reported by ntv.ru), drones were reported in Belgorod Oblast, Russia during the reporting window 21 Dec 2026–22 Dec 2026.",
+   "summary": "According to a cited source (reported by ntv.ru), drones were reported in Belgorod Oblast, Russia during the reporting window 21 Dec 2026–22 Dec 2026. According to an official source of an involved party (reported by ntv.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -1585,7 +2456,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1611,6 +2482,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:04.065+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-24",
@@ -1639,8 +2516,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-22",
-   "updatedAt": "2026-12-22",
-   "summary": "According to a cited source (reported by osnmedia.ru), drones were reported in Kaluga Oblast, Russia on 22 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by osnmedia.ru), drones were reported in Kaluga Oblast, Russia on 22 December 2026. According to an official source of an involved party (reported by osnmedia.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -1681,7 +2558,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1707,6 +2584,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:04.015+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-22",
@@ -3268,8 +4151,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-21",
-   "updatedAt": "2026-12-21",
-   "summary": "According to a cited source (reported by The Kyiv Independent), drones were reported in Nevinnomyssk, Russia on 21 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by The Kyiv Independent), drones were reported in Nevinnomyssk, Russia on 21 December 2026. According to an official source of an involved party (reported by The Kyiv Independent), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -3310,7 +4193,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -3336,6 +4219,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.874+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-21",
@@ -3616,11 +4505,11 @@
    "lat": 31.1,
    "lon": 46.2,
    "locationPrecision": "region",
-   "checkedAt": "2026-12-23",
+   "checkedAt": "2026-12-24",
    "autoCheckedAt": null,
-   "updatedAt": "2026-12-23",
-   "summary": "On the evening of Monday 21 December 2026 a vehicle was struck on the Basra–Baghdad highway in the Batha area of Dhi Qar province, southern Iraq. A Dhi Qar provincial spokesman told AFP the attack was carried out by a drone. Iraq’s Security Media Authority said four people died. Iran’s consul general in Basra said three of the dead were Iranian nationals, and Kataib Hezbollah named four of its members as killed. Iraq’s prime minister’s office condemned the strike as a violation of Iraqi sovereignty and ordered an investigation. Iran blamed the United States and Axios reported US officials saying US forces carried it out; the United States has not claimed it.",
-   "impact": "According to Iraq’s Security Media Authority, four people died and a fifth person, the driver, was injured when the vehicle caught fire. Iran’s consul general in Basra said three of the dead were Iranian nationals; Iraqi officials told the Associated Press that the dead included a Kataib Hezbollah commander and three Iranians linked to the Revolutionary Guard. These identities come from officials, Iranian authorities and the militia and have not been independently verified.",
+   "updatedAt": "2026-12-24",
+   "summary": "On the evening of Monday 21 December 2026 a vehicle was struck on the Basra–Baghdad highway in the Batha area of Dhi Qar province, southern Iraq. A Dhi Qar provincial spokesman told AFP the attack was carried out by a drone. Iraq’s Security Media Authority said four people died. Iran’s consul general in Basra first said three of the dead were Iranian nationals and on 23 December said all four were. Kataib Hezbollah named four of its members as killed. Iraq’s prime minister’s office condemned the strike as a violation of Iraqi sovereignty and ordered an investigation. Iran blamed the United States and Axios reported US officials saying US forces carried it out; the United States has not claimed it.",
+   "impact": "According to Iraq’s Security Media Authority, four people died and a fifth person, the driver, was injured when the vehicle caught fire. Iran’s consul general in Basra first said three of the dead were Iranian nationals and on 23 December said all four were. Iraq’s security spokesman also said all four were Iranian and that only the driver was Iraqi. Earlier, Iraqi officials told the Associated Press that the dead included a Kataib Hezbollah commander and three Iranians linked to the Revolutionary Guard. These identities come from officials, Iranian authorities and the militia and have not been independently verified.",
    "evidence": "Five published reports were read in full: AFP (via Al-Monitor), The National, Arab News (Associated Press), Al Jazeera and the BBC. They rest on several distinct original contributions: AFP’s security sources and a Dhi Qar provincial spokesman, the Iraqi Security Media Authority, the Iraqi prime minister’s office, Iran’s consul general and Foreign Ministry, a Kataib Hezbollah statement, anonymous Iraqi officials speaking to the Associated Press, and Axios’s report of US officials. The five reports repeat several of the same statements, so they are not counted as five investigations. Claims are shown as made by the named source. DroneLedger has not independently verified the strike.",
    "unknown": "Who carried out the strike is not established. Iran and Kataib Hezbollah blamed the United States and Axios cited US officials saying US forces did it, but the US Central Command declined to comment, no government has claimed it and Iraq’s government named no actor. The drone type and launch point are not established; Kataib Hezbollah said it was launched from Kuwait, which has not been verified. The identities and affiliations of the dead rest on officials, Iranian authorities and the militia. The outcome of the Iraqi investigation is unknown.",
    "attribution": "Not officially attributed. Iran and Kataib Hezbollah blame the United States, and Axios cited unnamed US officials saying US forces carried out the strike. The United States has not claimed responsibility and the Iraqi government has named no actor.",
@@ -3868,6 +4757,20 @@
      "quoteTranslation": {
       "en": "The US has not yet commented, but news outlet Axios cited an American official as saying that US forces had carried out the strike."
      }
+    },
+    {
+     "id": "consul-all-four-iranian",
+     "axis": "impact",
+     "statement": "Iran’s consul general in Basra told Reuters on 23 December that all four people killed were Iranian nationals, revising his earlier count of three.",
+     "quote": "all four people killed in an",
+     "claimant": "Iran’s consul general in Basra via Reuters",
+     "originId": "iran-consul-basra-2026-12-23",
+     "relay": "relayed",
+     "assessment": "context",
+     "note": "The consul revises his own count; the identities have not been independently verified.",
+     "sourceIndex": 11,
+     "quoteCheckedAt": "2026-12-24",
+     "quoteTranslation": {}
     }
    ],
    "droneStatusSources": [
@@ -3978,6 +4881,36 @@
      "language": "ar",
      "role": "additional reporting",
      "publishedAt": "2026-12-22T17:28:29+01:00"
+    },
+    {
+     "label": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/article-919024",
+     "published": "2026-12-22",
+     "family": "jpost",
+     "publisher": "The Jerusalem Post",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-22T14:15:11+00:00"
+    },
+    {
+     "label": "VOA Persian",
+     "url": "https://ir.voanews.com/a/iraq-confirms-four-iranians-killed-in-drone-strike/8238938.html",
+     "published": "2026-12-22",
+     "family": "voa",
+     "publisher": "VOA Persian",
+     "language": "fa",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-22T20:01:41+00:00"
+    },
+    {
+     "label": "Al-Monitor",
+     "url": "https://www.al-monitor.com/originals/2026/12/iranian-consul-says-iraq-drone-attack-victims-targeted-their-nationality",
+     "published": "2026-12-23",
+     "family": "reuters",
+     "publisher": "Al-Monitor",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T16:03:10-05:00"
     }
    ],
    "timeline": [
@@ -4005,6 +4938,11 @@
      "date": "2026-12-22",
      "text": "Iran’s Foreign Ministry blamed the United States; the US Central Command declined to comment.",
      "source": 6
+    },
+    {
+     "date": "2026-12-23",
+     "text": "Iran’s consul general in Basra says all four people killed were Iranian, revising his earlier count of three.",
+     "source": 11
     }
    ],
    "referencePoint": null,
@@ -4012,7 +4950,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 13,
+   "revision": 17,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -4038,6 +4976,30 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 17,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:40:51.444+00:00",
+     "note": "Update: Iran's consul general revised the number of Iranian nationals among the dead from three to four."
+    },
+    {
+     "revision": 16,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:03.983+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: Al-Monitor."
+    },
+    {
+     "revision": 15,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:03.704+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: VOA Persian."
+    },
+    {
+     "revision": 14,
+     "date": "2026-12-24",
+     "at": "2026-12-24T15:17:03.605+00:00",
+     "note": "Additional reporting links reviewed; evidence assessments unchanged. Added: The Jerusalem Post."
+    },
     {
      "revision": 13,
      "date": "2026-12-23",
@@ -5486,8 +6448,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-20",
-   "updatedAt": "2026-12-23",
-   "summary": "According to Rossiyskaya Gazeta, drones were reported in Belgorod Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026. According to a cited source (reported by Fontanka), drones were reported in Belgorod Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Belgorod Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026. According to a cited source (reported by Fontanka), drones were reported in Belgorod Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026. According to Rossiyskaya Gazeta, a shoot-down or interception was reported.",
    "impact": "According to an official source of an involved party, via Rossiyskaya Gazeta, as of 20 Dec 2026 10:09 UTC+03:00: 2 people killed and 9 people injured.",
    "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -5625,7 +6587,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -5651,6 +6613,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.841+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-12-23",
@@ -5691,8 +6659,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-20",
-   "updatedAt": "2026-12-20",
-   "summary": "According to Rossiyskaya Gazeta, drones were reported in Bryansk Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Bryansk Oblast, Russia during the reporting window 19 Dec 2026–20 Dec 2026. According to Rossiyskaya Gazeta, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -5733,7 +6701,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -5759,6 +6727,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.845+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-20",
@@ -12181,8 +13155,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-17",
-   "updatedAt": "2026-12-18",
-   "summary": "According to a cited source (reported by REN TV), drones were reported in Voronezh Oblast, Russia between the evening of 16 Dec 2026 and the morning of 17 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Voronezh Oblast, Russia between the evening of 16 Dec 2026 and the morning of 17 Dec 2026. According to an official source of an involved party (reported by REN TV), a shoot-down or interception was reported.",
    "impact": "According to an official source of an involved party, via REN TV, as of 17 Dec 2026 08:52 UTC+03:00: residential damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -12249,7 +13223,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -12275,6 +13249,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.768+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-18",
@@ -12309,7 +13289,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-17",
-   "updatedAt": "2026-12-21T03:50:06+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to an official source of an involved party (reported by REN TV), drones were reported in Rostov region, Russia on 17 Dec 2026. According to REN TV, citing Юрий Слюсарь: the source reported no casualties; this is not an independent finding; the source reported no damage; this is not an independent finding.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -12408,7 +13388,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -12471,6 +13451,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.757+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-17",
@@ -13450,7 +14436,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-16",
-   "updatedAt": "2026-12-21T03:50:07+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Al Jazeera Arabic, citing مصادر عسكرية سودانية: a drone was reportedly shot down.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -13530,7 +14516,7 @@
      }
     }
    ],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -13574,6 +14560,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.742+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-21",
@@ -15033,8 +16025,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-14",
-   "updatedAt": "2026-12-14",
-   "summary": "According to a cited source (reported by TSN), drones were reported in Chernivtsi, Ukraine on 14 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by TSN), drones were reported in Chernivtsi, Ukraine on 14 December 2026. According to an official source of an involved party (reported by TSN), a shoot-down or interception was reported.",
    "impact": "According to an official source of an involved party, via TSN, as of 14 Dec 2026 08:43 UTC+02:00: industrial damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -15091,7 +16083,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -15117,6 +16109,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.619+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-14",
@@ -15427,7 +16425,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-14",
-   "updatedAt": "2026-12-16",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Евгений Первышов: a fire was reported; a drone was reportedly shot down.",
    "impact": "According to an official source of an involved party, via Kyiv Post, as of 14 Dec 2026 09:02 UTC+02:00: civilian infrastructure damage and fire. According to an official source of an involved party, via Interfax, as of 14 Dec 2026 08:31 UTC+03:00: 1 person injured.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -15629,7 +16627,7 @@
      }
     }
    ],
-   "revision": 6,
+   "revision": 7,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -15690,6 +16688,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 7,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.572+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 6,
      "date": "2026-12-16",
@@ -15838,7 +16842,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-14",
-   "updatedAt": "2026-12-17",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Дмитрий Махонин: the drone attack was reportedly repelled; a drone was reportedly shot down; drone debris fell.",
    "impact": "According to an official source of an involved party, via Interfax, as of 14 Dec 2026 11:30 UTC+03:00: residential damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -15998,7 +17002,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -16076,6 +17080,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.640+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-12-17",
@@ -16971,8 +17981,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-14",
-   "updatedAt": "2026-12-20",
-   "summary": "According to a cited source (reported by Donya-e-Eqtesad), drones were reported in Kuwait on 14 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Donya-e-Eqtesad), drones were reported in Kuwait on 14 December 2026. According to an official source of an involved party (reported by Donya-e-Eqtesad), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -17043,7 +18053,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 8,
+   "revision": 9,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -17069,6 +18079,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 9,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.558+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 8,
      "date": "2026-12-20",
@@ -18287,7 +19303,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-13",
-   "updatedAt": "2026-12-14T08:57:57+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Al Jazeera, citing Saudi-led coalition: a drone was reportedly intercepted. According to Al Jazeera, citing Turki al-Maliki: a drone was reportedly shot down. According to news-brief.com, citing Al Jazeera: a drone was reportedly shot down.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -18421,7 +19437,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -18500,6 +19516,12 @@
    ],
    "history": [
     {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.529+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
+    {
      "revision": 4,
      "date": "2026-12-14",
      "at": "2026-12-14T03:42:44.407+00:00",
@@ -18533,8 +19555,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-13",
-   "updatedAt": "2026-12-13",
-   "summary": "According to Moscow's mayor (reported by Kommersant), drones were reported in Moscow, Russia on 13 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Moscow's mayor (reported by Kommersant), drones were reported in Moscow, Russia on 13 December 2026. According to Moscow's mayor (reported by Kommersant), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -18575,7 +19597,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -18601,6 +19623,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.553+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-13",
@@ -19742,8 +20770,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-12",
-   "updatedAt": "2026-12-12",
-   "summary": "According to Rossiyskaya Gazeta, drones were reported in Belgorod Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Belgorod Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026. According to Rossiyskaya Gazeta, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -19784,7 +20812,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -19810,6 +20838,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.451+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-12",
@@ -19838,8 +20872,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-12",
-   "updatedAt": "2026-12-12",
-   "summary": "According to Rossiyskaya Gazeta, drones were reported in Bryansk Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Rossiyskaya Gazeta, drones were reported in Bryansk Oblast, Russia during the reporting window 11 Dec 2026–12 Dec 2026. According to Rossiyskaya Gazeta, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -19880,7 +20914,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -19906,6 +20940,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.465+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-12",
@@ -20424,7 +21464,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-12",
-   "updatedAt": "2026-12-14T03:42:24+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to kiprinform.com, citing КСИР: a drone was reportedly shot down; the drone is named as MQ-9; a drone was reportedly intercepted.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -20557,7 +21597,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -20636,6 +21676,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.500+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-12",
@@ -21041,7 +22087,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-11",
-   "updatedAt": "2026-12-11T15:40:09+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to TASS, citing DPR Defense Headquarters: a drone was reportedly shot down.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -21124,7 +22170,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -21168,6 +22214,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.411+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-12-11",
@@ -22133,7 +23185,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-11",
-   "updatedAt": "2026-12-11T18:43:45+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to an official source of an involved party (reported by Fontanka), drones were reported in Leningrad Oblast, Russia on 11 Dec 2026. According to Interfax, citing Александр Дрозденко: a fire was reported.",
    "impact": "According to an official source of an involved party, via Fontanka, as of 11 Dec 2026 07:16 UTC+03:00: damage and fire.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -22252,7 +23304,7 @@
      }
     }
    ],
-   "revision": 8,
+   "revision": 10,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -22296,6 +23348,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 10,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.350+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 8,
      "date": "2026-12-11",
@@ -24305,7 +25363,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-09",
-   "updatedAt": "2026-12-10T04:56:52+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Yury Slyusar, governor of the Rostov region: a drone was reportedly shot down.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -24385,7 +25443,7 @@
      }
     }
    ],
-   "revision": 7,
+   "revision": 9,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -24429,6 +25487,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 9,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.214+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 7,
      "date": "2026-12-10",
@@ -28685,8 +29749,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-07",
-   "updatedAt": "2026-12-07",
-   "summary": "According to a cited source (reported by REN TV), drones were reported in Rostov region, Russia between the evening of 06 Dec 2026 and the morning of 07 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by REN TV), drones were reported in Rostov region, Russia between the evening of 06 Dec 2026 and the morning of 07 Dec 2026. According to an official source of an involved party (reported by REN TV), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -28727,7 +29791,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -28753,6 +29817,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.144+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-07",
@@ -29279,7 +30349,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-06",
-   "updatedAt": "2026-12-14T03:42:25+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to emirates24.net, citing الجيش اليمني: a drone was reportedly shot down.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -29349,7 +30419,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -29393,6 +30463,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.071+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-06",
@@ -29533,7 +30609,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-06",
-   "updatedAt": "2026-12-06T15:37:33+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to lviv.media, citing Львівська ОВА: a drone was reportedly shot down; drone debris fell; the stated local time is about 05:30.",
    "impact": "According to an official source of an involved party, via lviv.media, as of 06 Dec 2026 09:16 UTC+02:00: damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -29697,7 +30773,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -29777,6 +30853,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.049+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-06",
@@ -32350,8 +33432,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-07",
-   "updatedAt": "2026-12-07",
-   "summary": "According to Russia's Defence Ministry (reported by iz.ru), drones were reported in Russia on 5 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Russia's Defence Ministry (reported by iz.ru), drones were reported in Russia on 5 December 2026. According to Russia's Defence Ministry (reported by iz.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -32392,7 +33474,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -32418,6 +33500,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.032+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-07",
@@ -32446,7 +33534,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-05",
-   "updatedAt": "2026-12-05T16:37:14+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Vasily Anokhin: a drone was reportedly shot down; the source reported no casualties; this is not an independent finding.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -32554,7 +33642,7 @@
      }
     }
    ],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -32616,6 +33704,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:03.015+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-05",
@@ -33891,8 +34985,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-04",
-   "updatedAt": "2026-12-04",
-   "summary": "According to Rossiyskaya Gazeta and Russia's Defence Ministry (reported by Kommersant), drones were reported in Russia on 04 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Rossiyskaya Gazeta and Russia's Defence Ministry (reported by Kommersant), drones were reported in Russia on 04 Dec 2026. According to Rossiyskaya Gazeta, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -33946,7 +35040,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -33972,6 +35066,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.962+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-04",
@@ -34006,7 +35106,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-06",
-   "updatedAt": "2026-12-10T06:47:13+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to dddkursk.ru: a drone crashed. According to News.ru, citing Следственный комитет России: the authority opened an investigation.",
    "impact": "According to dddkursk.ru, as of 04 Dec 2026 16:11 UTC+03:00: residential damage. According to an official source of an involved party, via News.ru, as of 05 Dec 2026 08:04 UTC+00:00: residential damage, vehicle damage and fire.",
    "evidence": "Automatically compiled and published from 2 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -34173,7 +35273,7 @@
      }
     }
    ],
-   "revision": 7,
+   "revision": 8,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -34235,6 +35335,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 8,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.974+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 7,
      "date": "2026-12-06",
@@ -36003,8 +37109,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-03",
-   "updatedAt": "2026-12-03",
-   "summary": "According to a cited source (reported by Lenta.ru), drones were reported in Kaluga Oblast, Russia between the evening of 02 Dec 2026 and the morning of 03 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Lenta.ru), drones were reported in Kaluga Oblast, Russia between the evening of 02 Dec 2026 and the morning of 03 Dec 2026. According to an official source of an involved party (reported by Lenta.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -36045,7 +37151,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -36071,6 +37177,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.920+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-03",
@@ -36405,7 +37517,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-03",
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-24",
    "summary": "According to Radio Svoboda: a drone was reportedly shot down; a drone crashed; damage was reported to a residential building; damage was reported to a vehicle.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -36569,7 +37681,7 @@
      }
     }
    ],
-   "revision": 6,
+   "revision": 7,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -36666,6 +37778,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 7,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.888+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 6,
      "date": "2026-12-23",
@@ -38175,8 +39293,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-02",
-   "updatedAt": "2026-12-02",
-   "summary": "According to rg62.info, drones were reported in Ryazan Oblast, Russia on 2 December 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to rg62.info, drones were reported in Ryazan Oblast, Russia on 2 December 2026. According to rg62.info, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -38217,7 +39335,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -38243,6 +39361,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.810+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-02",
@@ -38383,7 +39507,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-02",
-   "updatedAt": "2026-12-02T16:39:23+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Александр Гусев: a drone was reportedly shot down.",
    "impact": "According to an official source of an involved party, via Life, as of 02 Dec 2026 07:31 UTC+03:00: civilian infrastructure damage and residential damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -38492,7 +39616,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -38537,6 +39661,12 @@
    ],
    "history": [
     {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.750+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
+    {
      "revision": 4,
      "date": "2026-12-02",
      "at": "2026-12-02T15:44:21.900+00:00",
@@ -38570,7 +39700,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-02",
-   "updatedAt": "2026-12-12T04:36:08+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to 24 Kanal, citing Юрій Слюсар: the source reported no casualties; this is not an independent finding; a drone was reportedly intercepted.",
    "impact": "According to an official source of an involved party, via 24 Kanal, as of 02 Dec 2026 09:19 UTC+02:00: vessel damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -38716,7 +39846,7 @@
      }
     }
    ],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -38778,6 +39908,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.757+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-12-07",
@@ -41200,8 +42336,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-01",
-   "updatedAt": "2026-12-01",
-   "summary": "According to a cited source (reported by Interfax), drones were reported in Belgorod Oblast, Russia during the reporting window 30 Nov 2026–01 Dec 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Interfax), drones were reported in Belgorod Oblast, Russia during the reporting window 30 Nov 2026–01 Dec 2026. According to an official source of an involved party (reported by Interfax), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier. This is a reporting period, not an exact incident day.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -41242,7 +42378,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -41268,6 +42404,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.722+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-12-01",
@@ -41456,7 +42598,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-01",
-   "updatedAt": "2026-12-13",
+   "updatedAt": "2026-12-24",
    "summary": "According to an official source of an involved party (reported by topnews.ru), drones were reported in Leningrad Oblast, Russia on 01 Dec 2026. According to Current Time, citing Александр Дрозденко: the source reported no casualties; this is not an independent finding.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -41548,7 +42690,7 @@
      }
     }
    ],
-   "revision": 11,
+   "revision": 12,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -41593,6 +42735,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 12,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.599+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 11,
      "date": "2026-12-13",
@@ -44411,7 +45559,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-29",
-   "updatedAt": "2026-11-29T15:44:20+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to ZN.ua, citing Роман Романюк: a drone was reportedly shot down; drone debris fell; a fire was reported.",
    "impact": "According to an official source of an involved party, via ZN.ua, as of 29 Nov 2026 12:45 UTC+02:00: fire.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -44551,7 +45699,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -44629,6 +45777,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.494+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-11-29",
@@ -45237,7 +46391,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-29",
-   "updatedAt": "2026-11-29T15:44:24+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Андрей Клычков: a drone was reportedly shot down; the source reported no casualties; this is not an independent finding; damage was reported to a residential building.",
    "impact": "According to an official source of an involved party, via Interfax, as of 29 Nov 2026 09:48 UTC+03:00: residential damage.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -45379,7 +46533,7 @@
      }
     }
    ],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -45460,6 +46614,12 @@
    ],
    "history": [
     {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.456+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
+    {
      "revision": 2,
      "date": "2026-11-29",
      "at": "2026-11-29T07:45:58.402+00:00",
@@ -45487,7 +46647,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-29",
-   "updatedAt": "2026-11-29T17:18:27+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Interfax, citing Василий Анохин: a drone was reportedly shot down; the source reported no casualties; this is not an independent finding.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -45595,7 +46755,7 @@
      }
     }
    ],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -45657,6 +46817,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.471+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-11-29",
@@ -45821,8 +46987,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-29",
-   "updatedAt": "2026-11-29",
-   "summary": "According to a cited source (reported by penzainform.ru), drones were reported in Penza Oblast, Russia on 29 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by penzainform.ru), drones were reported in Penza Oblast, Russia on 29 November 2026. According to an official source of an involved party (reported by penzainform.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -45863,7 +47029,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -45889,6 +47055,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.403+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-11-29",
@@ -47672,8 +48844,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-29",
-   "updatedAt": "2026-12-04",
-   "summary": "According to Russia's Defence Ministry (reported by m24.ru), drones were reported in Russia on 28 Nov 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to Russia's Defence Ministry (reported by m24.ru), drones were reported in Russia on 28 Nov 2026. According to Russia's Defence Ministry (reported by m24.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -47713,7 +48885,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -47739,6 +48911,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.347+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-12-04",
@@ -50149,8 +51327,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-28",
-   "updatedAt": "2026-11-28",
-   "summary": "According to a cited source, drones were reported in Saudi Arabia on 27 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source, drones were reported in Saudi Arabia on 27 November 2026. According to an official source of an involved party, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -50191,7 +51369,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 5,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -50217,6 +51395,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:02.109+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 5,
      "date": "2026-11-28",
@@ -50882,7 +52066,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-28",
-   "updatedAt": "2026-12-15T03:44:33+00:00",
+   "updatedAt": "2026-12-24",
    "summary": "According to Fontanka, an official source of an involved party (reported by Komsomolskaya Pravda), an official source of an involved party and an official source of an involved party (reported by Life), drones were reported in Leningrad Oblast, Russia on 27 Nov 2026. According to Interfax, citing Александр Дрозденко: the area was closed.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Automatically compiled and published from 5 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -51041,7 +52225,7 @@
      }
     }
    ],
-   "revision": 12,
+   "revision": 13,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -51085,6 +52269,12 @@
     }
    ],
    "history": [
+    {
+     "revision": 13,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.961+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 12,
      "date": "2026-12-04",
@@ -53516,8 +54706,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-26",
-   "updatedAt": "2026-11-26",
-   "summary": "According to a cited source (reported by m24.ru), drones were reported in Tula Oblast, Russia on 26 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by m24.ru), drones were reported in Tula Oblast, Russia on 26 November 2026. According to an official source of an involved party (reported by m24.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -53557,7 +54747,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -53583,6 +54773,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.784+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-11-26",
@@ -53736,8 +54932,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-26",
-   "updatedAt": "2026-11-26",
-   "summary": "According to a cited source (reported by riavrn.ru), drones were reported in Belgorod Oblast, Russia on 26 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by riavrn.ru), drones were reported in Belgorod Oblast, Russia on 26 November 2026. According to an official source of an involved party (reported by riavrn.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -53778,7 +54974,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -53804,6 +55000,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.844+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-11-26",
@@ -55123,8 +56325,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-26",
-   "updatedAt": "2026-11-26",
-   "summary": "According to a cited source (reported by Shafaq News), drones were reported in Saudi Arabia on 25 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Shafaq News), drones were reported in Saudi Arabia on 25 November 2026. According to an official source of an involved party (reported by Shafaq News), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -55175,7 +56377,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 5,
+   "revision": 6,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -55201,6 +56403,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 6,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.770+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 5,
      "date": "2026-11-26",
@@ -55692,8 +56900,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-25",
-   "updatedAt": "2026-11-25",
-   "summary": "According to a cited source (reported by iz.ru), drones were reported in Voronezh Oblast, Russia on 25 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by iz.ru), drones were reported in Voronezh Oblast, Russia on 25 November 2026. According to an official source of an involved party (reported by iz.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -55744,7 +56952,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 3,
+   "revision": 4,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -55770,6 +56978,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.756+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 3,
      "date": "2026-11-25",
@@ -58060,8 +59274,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-24",
-   "updatedAt": "2026-11-24",
-   "summary": "According to News.ru, drones were reported in Belgorod Oblast, Russia on 24 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to News.ru, drones were reported in Belgorod Oblast, Russia on 24 November 2026. According to News.ru, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -58102,7 +59316,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -58128,6 +59342,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.671+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 2,
      "date": "2026-11-24",
@@ -58252,8 +59472,8 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-11-24",
-   "updatedAt": "2026-11-24",
-   "summary": "According to a cited source (reported by Lenta.ru), drones were reported in Kaluga Oblast, Russia on 24 November 2026. According to a cited source, drones were reported in Kaluga Oblast, Russia on 24 November 2026. According to a cited source (reported by TV8), drones were reported in Kaluga Oblast, Russia on 24 November 2026.",
+   "updatedAt": "2026-12-24",
+   "summary": "According to a cited source (reported by Lenta.ru), drones were reported in Kaluga Oblast, Russia on 24 November 2026. According to a cited source, drones were reported in Kaluga Oblast, Russia on 24 November 2026. According to a cited source (reported by TV8), drones were reported in Kaluga Oblast, Russia on 24 November 2026. According to an official source of an involved party (reported by Lenta.ru), a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Automatically compiled and published from 3 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -58320,7 +59540,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -58346,6 +59566,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:43:01.617+00:00",
+     "note": "The summary now also states the shoot-down or interception that a cited source reports."
+    },
     {
      "revision": 4,
      "date": "2026-11-24",
@@ -175775,9 +177001,9 @@
    "lat": -37.81,
    "lon": 144.96,
    "locationPrecision": "region",
-   "checkedAt": "2026-11-27",
+   "checkedAt": "2026-12-24",
    "autoCheckedAt": null,
-   "updatedAt": "2026-11-27",
+   "updatedAt": "2026-12-24",
    "summary": "A 500-drone light show lost control shortly after launch at Melbourne’s Docklands on 14 July 2023. Australia’s transport safety investigator later found that winds exceeded the aircraft’s operating capability. Its final report recorded 427 drones entering Victoria Harbour and 236 recovered.",
    "impact": "Of the 500 drones, 427 entered the water and divers recovered 236, according to the final report. 7NEWS documented the retrieval effort two days after the accident. The operator subsequently reported improved training and pre-flight wind checks to the safety investigator.",
    "evidence": "The Australian Transport Safety Bureau reconstructed the flight using flight records and interviews. It found that the crew lacked a wind measurement at show height before launch and did not recognise the limit exceedance after take-off. Separately, ABC interviewed the operator and 7NEWS interviewed a recovery diver. Their early accounts document the retrieval effort. The final totals come from the safety investigation.",
@@ -175866,7 +177092,7 @@
     {
      "label": "DroneXL: contemporary report, operator account and recovery",
      "url": "https://dronexl.co/2023/07/16/drone-light-show-yarra-river/",
-     "published": "2023-07-16",
+     "published": "2023-07-17",
      "family": "dronexl",
      "publishedAt": "2023-07-17T01:41:01.000Z"
     },
@@ -175881,7 +177107,7 @@
      "url": "https://7news.com.au/news/vic/hundreds-of-drones-retrieved-from-victoria-harbour-docklands-following-light-show-malfunction--c-11297934",
      "published": "2023-07-17",
      "family": "seven-news",
-     "publishedAt": "2023-07-16T22:29:55.000Z"
+     "publishedAt": "2023-07-17T06:29:55+08:00"
     }
    ],
    "timeline": [
@@ -175906,7 +177132,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 4,
+   "revision": 5,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -175932,6 +177158,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 5,
+     "date": "2026-12-24",
+     "at": "2026-12-24T16:04:03.678+00:00",
+     "note": "Two source publication dates now follow the publishers' own timestamps. No change to the incident account."
+    },
     {
      "revision": 4,
      "date": "2026-11-27",
