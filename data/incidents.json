@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T03:44:36+00:00",
- "release": "20261225T034444780066-3c4f30",
+ "generated": "2026-12-25T19:49:36+00:00",
+ "release": "20261225T195047474896-512542",
  "coverage": "Curated archive; not a complete or live record.",
  "license": {
   "name": "CC BY 4.0",
@@ -9,6 +9,292 @@
   "excludes": "Quoted source passages and linked articles remain the copyright of their publishers; they are included as short quotations for verification. Linked media and satellite images remain the rights holders' property; no image or video licence is granted by this dataset. Fonts (SIL OFL) and map data (Natural Earth, public domain) keep their own terms. City and region names in automatically published dossiers are checked against GeoNames (geonames.org, CC BY 4.0). Drone drawings and animations are schematic illustrations of a type, not evidence about any incident."
  },
  "incidents": [
+  {
+   "id": "auto-ua-2026-12-25-890ca70c30",
+   "title": "Drone report in Kherson, Ukraine",
+   "place": "Kherson",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-25",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-25",
+   "updatedAt": "2026-12-25T15:42:19+00:00",
+   "summary": "According to Espreso, drones were reported in Kherson, Ukraine on 25 Dec 2026. According to Espreso, citing ДСНС: a fire was reported.",
+   "impact": "According to an official source of an involved party, via Espreso, as of 25 Dec 2026 09:58 UTC+02:00: residential damage, vehicle damage and fire.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Espreso (2026-12-25)",
+     "url": "https://espreso.tv/viyna-z-rosiyeyu-rosiyani-atakuvali-bagatopoverkhivku-v-khersoni-u-rizdvyanu-nich-vryatuvali-dvokh-zhinok",
+     "published": "2026-12-25",
+     "family": "espreso",
+     "publishedAt": "2026-12-25T09:58:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Espreso published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 46.64,
+    "lon": 32.61,
+    "level": "city",
+    "name": "Kherson"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-25T09:58:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_residential",
+     "via": "Espreso",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-25T09:58:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_vehicle",
+     "via": "Espreso",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    },
+    {
+     "asOf": "2026-12-25T09:58:00+02:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "fire",
+     "via": "Espreso",
+     "who": {
+      "kind": "role",
+      "id": "party"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [
+    {
+     "field": "eventFacts",
+     "sourceUrl": "https://espreso.tv/viyna-z-rosiyeyu-rosiyani-atakuvali-bagatopoverkhivku-v-khersoni-u-rizdvyanu-nich-vryatuvali-dvokh-zhinok",
+     "quote": "У ніч проти 25 грудня російські війська атакували безпілотником багатоповерховий житловий будинок у Херсоні. Унаслідок влучання виникла пожежа у двох квартирах",
+     "speaker": "ДСНС",
+     "role": "party",
+     "asOf": "2026-12-25T09:58:00+02:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "value": {
+      "kind": "fire",
+      "sourceIndex": 0,
+      "support": "виникла пожежа у двох квартирах",
+      "frame": {
+       "place": "Херсоні",
+       "date": "25 грудня"
+      }
+     },
+     "check": {
+      "checkedAt": "2026-12-25T15:42:19+00:00",
+      "contentHash": "ddfce33aa9249739499c6df54f370c22802d7fba36a1387dd91d82bf4a72e190",
+      "finalUrl": "https://espreso.tv/viyna-z-rosiyeyu-rosiyani-atakuvali-bagatopoverkhivku-v-khersoni-u-rizdvyanu-nich-vryatuvali-dvokh-zhinok",
+      "matchedIn": "article",
+      "robots": "allowed",
+      "digest": "ccb2b711419aaafbc89a56146dc416bcc3487a391b074b8b1aaa94df7925a020"
+     }
+    }
+   ],
+   "revision": 4,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [
+    {
+     "kind": "fire",
+     "sourceIndex": 0,
+     "support": "виникла пожежа у двох квартирах",
+     "frame": {
+      "place": "Херсоні",
+      "date": "25 грудня"
+     },
+     "quote": "У ніч проти 25 грудня російські війська атакували безпілотником багатоповерховий житловий будинок у Херсоні. Унаслідок влучання виникла пожежа у двох квартирах",
+     "speaker": "ДСНС",
+     "role": "party",
+     "sourceUrl": "https://espreso.tv/viyna-z-rosiyeyu-rosiyani-atakuvali-bagatopoverkhivku-v-khersoni-u-rizdvyanu-nich-vryatuvali-dvokh-zhinok",
+     "asOf": "2026-12-25T09:58:00+02:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "checkedAt": "2026-12-25T15:42:19+00:00"
+    }
+   ],
+   "history": [
+    {
+     "revision": 4,
+     "date": "2026-12-25",
+     "at": "2026-12-25T11:49:52.476+00:00",
+     "note": "Source evidence updated after an AI-assisted check. The source list of this version shows which sources it uses."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-25",
+     "at": "2026-12-25T08:26:47.928+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-ua-2026-12-25-2b0bccc048",
+   "title": "Drone report in Kherson region, Ukraine",
+   "place": "Kherson region",
+   "country": "Ukraine",
+   "countryCode": "UA",
+   "scope": "single",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-25",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "unknown",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "unknown",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-25",
+   "updatedAt": "2026-12-25",
+   "summary": "According to a cited source, drones were reported in Kherson region, Ukraine on 25 December 2026.",
+   "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "Ukrinform (2026-12-25)",
+     "url": "https://www.ukrinform.ua/rubric-regions/4198851-rosiani-popri-peremira-prodovzuut-poluvati-na-civilnih-na-hersonsini-dronom-atakuvali-colovika.html",
+     "published": "2026-12-25",
+     "family": "ukrinform",
+     "publishedAt": "2026-12-25T12:56:00+02:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "Ukrinform published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 46.64,
+    "lon": 32.61,
+    "level": "region",
+    "name": "Kherson region"
+   },
+   "impactReports": [],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
+   "revision": 2,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 2,
+     "date": "2026-12-25",
+     "at": "2026-12-25T18:43:11.308+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
   {
    "id": "auto-ru-undated-203db92e23",
    "title": "Drone report in Kursk Oblast, Russia",
@@ -317,8 +603,8 @@
    "locationPrecision": "country",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-24",
-   "summary": "According to a cited source (reported by townhall.com), drones were reported in Kuwait on 24 December 2026.",
+   "updatedAt": "2026-12-25T04:10:34+00:00",
+   "summary": "According to townhall.com, citing Kuwaiti Army General Staff: a drone was reportedly intercepted.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
    "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
@@ -340,6 +626,16 @@
      "published": "2026-12-24",
      "family": "townhall",
      "publishedAt": "2026-12-24T12:50:26-05:00"
+    },
+    {
+     "label": "Emirates 24|7",
+     "url": "https://www.emirates247.com/world/kuwaiti-air-defences-responding-to-hostile-drone-attacks/9210",
+     "published": "2026-12-24",
+     "family": "emirates247",
+     "publisher": "Emirates 24|7",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T22:01:00+04:00"
     }
    ],
    "timeline": [
@@ -358,8 +654,36 @@
    "impactReports": [],
    "series": [],
    "plainSummary": {},
-   "autoEnrichments": [],
-   "revision": 2,
+   "autoEnrichments": [
+    {
+     "field": "eventFacts",
+     "sourceUrl": "https://townhall.com/news/cameron-arcand/2026/12/24/iran-strikes-kuwait-again-in-hostile-christmas-eve-drone-attacks-n2688670",
+     "quote": "The General Staff of the Army notes that any explosions heard are the result of air defense systems intercepting hostile attacks,” the Kuwaiti Army posted to X on Thursday",
+     "speaker": "Kuwaiti Army General Staff",
+     "role": "party",
+     "asOf": "2026-12-24T12:50:26-05:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "value": {
+      "kind": "intercepted",
+      "sourceIndex": 0,
+      "support": "air defense systems intercepting hostile attacks",
+      "frame": {
+       "place": "Kuwait",
+       "date": "Thursday"
+      }
+     },
+     "check": {
+      "checkedAt": "2026-12-25T04:10:34+00:00",
+      "contentHash": "57ee127f171e07ddbd921aee7b8e37bb913204bd21d55502f26f0435eb84a6c9",
+      "finalUrl": "https://townhall.com/news/cameron-arcand/2026/12/24/iran-strikes-kuwait-again-in-hostile-christmas-eve-drone-attacks-n2688670",
+      "matchedIn": "article",
+      "robots": "allowed",
+      "digest": "9b44bd18ea237e48a7fa6130af5af999184a987f59937cc4c5d93ab3a036ccf5"
+     }
+    }
+   ],
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -383,8 +707,32 @@
    "assessment_droneType_level": null,
    "assessment_droneType_range_low": null,
    "assessment_droneType_range_high": null,
-   "eventFacts": [],
+   "eventFacts": [
+    {
+     "kind": "intercepted",
+     "sourceIndex": 0,
+     "support": "air defense systems intercepting hostile attacks",
+     "frame": {
+      "place": "Kuwait",
+      "date": "Thursday"
+     },
+     "quote": "The General Staff of the Army notes that any explosions heard are the result of air defense systems intercepting hostile attacks,” the Kuwaiti Army posted to X on Thursday",
+     "speaker": "Kuwaiti Army General Staff",
+     "role": "party",
+     "sourceUrl": "https://townhall.com/news/cameron-arcand/2026/12/24/iran-strikes-kuwait-again-in-hostile-christmas-eve-drone-attacks-n2688670",
+     "asOf": "2026-12-24T12:50:26-05:00",
+     "method": "ai-assisted-source-check",
+     "eventScope": "same-incident",
+     "checkedAt": "2026-12-25T04:10:34+00:00"
+    }
+   ],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:49.211+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: Emirates 24|7."
+    },
     {
      "revision": 2,
      "date": "2026-12-24",
@@ -413,7 +761,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-24",
+   "updatedAt": "2026-12-25",
    "summary": "According to a cited source, drones were reported in Jask, Iran on 24 December 2026. According to an official source of an involved party, a shoot-down or interception was reported.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -444,6 +792,16 @@
      "published": "2026-12-24",
      "family": "youm7",
      "publishedAt": "2026-12-24T09:35:39Z"
+    },
+    {
+     "label": "Al Jazeera Arabic",
+     "url": "https://www.aljazeera.net/news/2026/12/24/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ad%d8%b1%d8%b3-%d8%a7%d9%84%d8%ab%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a-%d8%a5%d8%b3%d9%82%d8%a7%d8%b7",
+     "published": "2026-12-24",
+     "family": "aljazeera",
+     "publisher": "Al Jazeera Arabic",
+     "language": "ar",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T06:23:30+00:00"
     }
    ],
    "timeline": [
@@ -463,7 +821,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 2,
+   "revision": 3,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -489,6 +847,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:48.701+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: Al Jazeera Arabic."
+    },
     {
      "revision": 2,
      "date": "2026-12-24",
@@ -542,6 +906,16 @@
      "published": "2026-12-24",
      "family": "kommersant",
      "publishedAt": "2026-12-24T20:34:56Z"
+    },
+    {
+     "label": "Report.az",
+     "url": "https://report.az/ru/drugie-strany/pri-udare-bpla-po-dvum-avtomobilyam-v-irake-pogibli-pyat-chelovek",
+     "published": "2026-12-24",
+     "family": "report-az",
+     "publisher": "Report.az",
+     "language": "ru",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T23:10:14+04:00"
     }
    ],
    "timeline": [
@@ -588,6 +962,124 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
+   "revision": 3,
+   "media": [],
+   "operationalEffects": [],
+   "followUp": [],
+   "archiveEntity": null,
+   "namedLocation": null,
+   "publisherMedia": [],
+   "reportTiming": null,
+   "archivePattern": null,
+   "assessment": null,
+   "outcome": [],
+   "assessment_scale_version": null,
+   "assessment_operator_subject": null,
+   "assessment_operator_level": null,
+   "assessment_operator_range_low": null,
+   "assessment_operator_range_high": null,
+   "assessment_target_subject": null,
+   "assessment_target_level": null,
+   "assessment_target_range_low": null,
+   "assessment_target_range_high": null,
+   "assessment_droneType_subject": null,
+   "assessment_droneType_level": null,
+   "assessment_droneType_range_low": null,
+   "assessment_droneType_range_high": null,
+   "eventFacts": [],
+   "history": [
+    {
+     "revision": 3,
+     "date": "2026-12-25",
+     "at": "2026-12-25T15:37:59.677+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: Report.az."
+    },
+    {
+     "revision": 2,
+     "date": "2026-12-25",
+     "at": "2026-12-25T00:26:35.717+00:00",
+     "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
+    }
+   ]
+  },
+  {
+   "id": "auto-co-2026-12-24-b576965d73",
+   "title": "Drone wave reported in Colombia",
+   "place": "Colombia",
+   "country": "Colombia",
+   "countryCode": "CO",
+   "scope": "wave",
+   "review": "auto",
+   "corroboration": "single",
+   "dateKind": "event",
+   "date": "2026-12-24",
+   "category": "conflict",
+   "droneStatus": "reported",
+   "impactStatus": "reported",
+   "attributionStatus": "none",
+   "lat": null,
+   "lon": null,
+   "locationPrecision": "country",
+   "checkedAt": null,
+   "autoCheckedAt": "2026-12-25",
+   "updatedAt": "2026-12-25",
+   "summary": "According to pulzo.com, drones were reported in Colombia on 24 December 2026.",
+   "impact": "According to a non-involved official body, via pulzo.com, as of 25 Dec 2026 11:06 UTC-05:00: civilian infrastructure damage.",
+   "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
+   "unknown": "Not yet assessed by an editor: impact, exact location, operator and intent.",
+   "attribution": "Not assessed in this automatic report; see the cited sources for any claims of responsibility.",
+   "windowStart": null,
+   "windowEnd": null,
+   "windowBasis": null,
+   "droneTypes": [],
+   "claims": [],
+   "droneStatusSources": [
+    0
+   ],
+   "impactStatusSources": [
+    0
+   ],
+   "attributionSources": [],
+   "sources": [
+    {
+     "label": "pulzo.com (2026-12-25)",
+     "url": "https://www.pulzo.com/nacion/ataques-con-drones-explosivos-en-colombia-violencia-y-desplazamiento-en-navidad-2023-PP5388406A",
+     "published": "2026-12-25",
+     "family": "pulzo",
+     "publishedAt": "2026-12-25T11:06:14-05:00"
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-25",
+     "text": "pulzo.com published a report on this incident.",
+     "source": 0
+    }
+   ],
+   "referencePoint": {
+    "lat": 3.37,
+    "lon": -73.17,
+    "level": "country",
+    "name": "Colombia"
+   },
+   "impactReports": [
+    {
+     "asOf": "2026-12-25T11:06:14-05:00",
+     "n": null,
+     "qual": null,
+     "src": 0,
+     "state": "reported",
+     "type": "damage_civilian_infrastructure",
+     "via": "pulzo.com",
+     "who": {
+      "kind": "role",
+      "id": "independent"
+     }
+    }
+   ],
+   "series": [],
+   "plainSummary": {},
+   "autoEnrichments": [],
    "revision": 2,
    "media": [],
    "operationalEffects": [],
@@ -617,7 +1109,7 @@
     {
      "revision": 2,
      "date": "2026-12-25",
-     "at": "2026-12-25T00:26:35.717+00:00",
+     "at": "2026-12-25T16:44:27.679+00:00",
      "note": "Published automatically after passing the automatic checks (pilot); not yet reviewed by an editor."
     }
    ]
@@ -642,7 +1134,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-24",
+   "updatedAt": "2026-12-25",
    "summary": "According to 自由時報 (Liberty Times), drones were reported in Kyiv, Ukraine on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -665,6 +1157,26 @@
      "published": "2026-12-23",
      "family": "ltn",
      "publishedAt": "2026-12-23T18:48:36+08:00"
+    },
+    {
+     "label": "International Committee of the Red Cross",
+     "url": "https://www.icrc.org/en/news-release/ukraine-icrc-offices-kyiv-damaged-drone-one-staff-member-injured",
+     "published": "2026-12-23",
+     "family": "icrc",
+     "publisher": "International Committee of the Red Cross",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T19:11:54+01:00"
+    },
+    {
+     "label": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/93793",
+     "published": "2026-12-23",
+     "family": "kyivpost",
+     "publisher": "Kyiv Post",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-23T21:45:00+02:00"
     }
    ],
    "timeline": [
@@ -684,7 +1196,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 16,
+   "revision": 17,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -710,6 +1222,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 17,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:53.389+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: International Committee of the Red Cross, Kyiv Post."
+    },
     {
      "revision": 16,
      "date": "2026-12-24",
@@ -1011,7 +1529,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-23",
+   "updatedAt": "2026-12-25",
    "summary": "According to a cited source (reported by Interfax), drones were reported in Rostov-on-Don, Russia on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Single-source report, automatically published: one source reports drone presence at this place and date. It has not been corroborated by a second independent source and may be incomplete or wrong. It is shown so that early and local reports are visible; treat it as unverified. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -1034,6 +1552,16 @@
      "published": "2026-12-23",
      "family": "interfax",
      "publishedAt": "2026-12-23T22:40+03:00"
+    },
+    {
+     "label": "The Moscow Times",
+     "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609",
+     "published": "2026-12-24",
+     "family": "moscowtimes",
+     "publisher": "The Moscow Times",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T11:38:11+03:00"
     }
    ],
    "timeline": [
@@ -1053,7 +1581,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 6,
+   "revision": 8,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1079,6 +1607,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 8,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:52.817+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: The Moscow Times."
+    },
     {
      "revision": 6,
      "date": "2026-12-24",
@@ -1445,7 +1979,7 @@
    "locationPrecision": "unknown",
    "checkedAt": null,
    "autoCheckedAt": "2026-12-24",
-   "updatedAt": "2026-12-24",
+   "updatedAt": "2026-12-25",
    "summary": "According to Moldova 1, drones were reported in Soroca District, Moldova on 23 December 2026. According to Ukrainska Pravda, drones were reported in Soroca District, Moldova on 23 December 2026. According to TV8, drones were reported in Soroca District, Moldova on 23 December 2026.",
    "impact": "No eligible attributed impact claim is included; this does not mean no impact occurred.",
    "evidence": "Automatically compiled and published from 3 cited articles that each report drone presence at this place and date. An automatic check found them to describe the same incident and found claims that appear to come from at least two different sources; that independence has not been established by an editor. Claims are shown as made by the named source; claims by a party to a conflict remain claims. For conflict incidents only the city or region named in the reports is shown, never a precise location, and no operational details; the cited articles may contain more precise details than this dossier. This is not a warning service: for incoming threats, follow official alerts. DroneLedger has not independently verified the claims and an editor has not yet reviewed this dossier.",
@@ -1484,6 +2018,16 @@
      "published": "2026-12-24",
      "family": "tv8",
      "publishedAt": "2026-12-24T09:52:39.000Z"
+    },
+    {
+     "label": "Ukrainska Pravda",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/24/8069279/",
+     "published": "2026-12-24",
+     "family": "pravda",
+     "publisher": "Ukrainska Pravda",
+     "language": "en",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T13:36:00+02:00"
     }
    ],
    "timeline": [
@@ -1513,7 +2057,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 6,
+   "revision": 7,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1539,6 +2083,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 7,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:51.289+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: Ukrainska Pravda."
+    },
     {
      "revision": 6,
      "date": "2026-12-24",
@@ -1675,7 +2225,7 @@
    "locationPrecision": "region",
    "checkedAt": "2026-12-24",
    "autoCheckedAt": null,
-   "updatedAt": "2026-12-24",
+   "updatedAt": "2026-12-25",
    "summary": "Finnish Air Force F/A-18 Hornets shot down an object, likely a drone, over central Finland on 23 December 2026. It had crossed the eastern border at 11:18 local time and came down in the Havukkamäki area, about 20 km northeast of Pihtipudas. Police found the object early on 24 December. The Finnish Defence Forces say it was either a drone or a missile; the type has not been confirmed.",
    "impact": "The cited sources report no injuries or damage on the ground. Finnish authorities closed off the area where the object came down and asked the public to stay away. The Defence Forces said they had detected no other targets.",
    "evidence": "The shoot-down is stated by the Finnish Air Force and the Finnish Defence Forces and reported by Yle, Tagesschau, SVT and NOS. All of these rest on the Finnish military's own account. Sources differ on two points. Time: the Air Force and Yle give 11:55, while the Defence Forces update gives both 11:53 and 11:55. Region: the Air Force places Havukkamäki in Northern Ostrobothnia, while Yle and NOS describe the event as over Central Finland.",
@@ -1896,6 +2446,16 @@
      "publisher": "Yle",
      "language": "fi",
      "publishedAt": "2026-12-24T14:47:29+02:00"
+    },
+    {
+     "label": "Helsingin Sanomat",
+     "url": "https://www.hs.fi/suomi/art-2000012501711.html",
+     "published": "2026-12-24",
+     "family": "hs",
+     "publisher": "Helsingin Sanomat",
+     "language": "fi",
+     "role": "additional reporting",
+     "publishedAt": "2026-12-24T06:46:00+02:00"
     }
    ],
    "timeline": [
@@ -1925,7 +2485,7 @@
    "series": [],
    "plainSummary": {},
    "autoEnrichments": [],
-   "revision": 8,
+   "revision": 9,
    "media": [],
    "operationalEffects": [],
    "followUp": [],
@@ -1951,6 +2511,12 @@
    "assessment_droneType_range_high": null,
    "eventFacts": [],
    "history": [
+    {
+     "revision": 9,
+     "date": "2026-12-25",
+     "at": "2026-12-25T04:08:47.288+00:00",
+     "note": "Reviewed additional reporting for the same incident. Added: Helsingin Sanomat."
+    },
     {
      "revision": 8,
      "date": "2026-12-24",

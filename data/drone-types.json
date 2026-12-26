@@ -1,8 +1,8 @@
 {
  "publisher": "DroneLedger",
  "site": "https://droneincidents.com",
- "generated": "2026-12-25T03:44:36+00:00",
- "release": "20261225T034444780066-3c4f30",
+ "generated": "2026-12-25T19:49:36+00:00",
+ "release": "20261225T195047474896-512542",
  "license": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -57,7 +57,7 @@
   "manifest": "https://droneincidents.com/data/doi-snapshots.json",
   "note": "Concept DOI identifies the archive series, not this live release or any particular dossier revision. Exact version membership is published in the DOI binding manifest."
  },
- "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Drone report in Kursk Oblast, Russia · during the reporting window 23 Dec 2026–24 Dec 2026”, dossier auto-ru-undated-203db92e23, revision 2, updated 2026-12-24. https://droneincidents.com/incident/auto-ru-undated-203db92e23/",
+ "howToCite": "Cite the dossier URL and revision, e.g. DroneLedger, “Fire reported after drone attack in Kherson”, dossier auto-ua-2026-12-25-890ca70c30, revision 4, updated 2026-12-25T15:42:19+00:00. https://droneincidents.com/incident/auto-ua-2026-12-25-890ca70c30/",
  "note": "Unit costs are published third-party estimates with source, year and price basis; they vary widely. DroneLedger selects and links them; it does not produce its own cost figures.",
  "acquisitionNote": "acquisition: how each user obtains the type (domestic-production, licensed-production, import, localised-production, local-assembly, commercial-off-the-shelf, captured, unknown), with stage (planned, contracted, in-production, delivered, observed-operational, unknown, not-assessed) and typeIdentification (named or inferred), from open sources researched 2026-10-12. confidence concerns the route claim; contested = a party denies it, sources disagree, or it rests only on a party's claim. Catalogue background, not evidence about any specific incident.",
  "specsNote": "specs is legacy catalogue text kept for continuity. Its values are not individually bound to a quoted source and can differ from the type page. Source-bound figures, each with a literal quote, are in research.observations and in /api/v1/drone-profiles/<id>.json; cite those.",
