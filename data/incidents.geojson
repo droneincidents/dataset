@@ -2,8 +2,8 @@
  "type": "FeatureCollection",
  "publisher": "DroneLedger",
  "site": "https://droneincidents.com",
- "generated": "2026-12-31T02:48:51+00:00",
- "release": "20261231T024919425650-b3019b",
+ "generated": "2026-12-31T20:47:34+00:00",
+ "release": "20261231T205152586453-99f984",
  "license": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -1285,15 +1285,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 2,
-    "updatedAt": "2026-12-30",
+    "revision": 5,
+    "updatedAt": "2026-12-31",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-30",
+    "autoCheckedAt": "2026-12-31",
     "url": "https://droneincidents.com/incident/auto-co-2026-12-29-2eede3a417/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "e632382d2dd65c6d1586d8434081737a6d2e9bf9a0b79122a288c2e4cde82ca6"
+    "recordHash": "fcafc90ac774f976818b1376c4d06eff92e2a76e94c0cadad8b63d0360751eb5"
    }
   },
   {
@@ -1313,7 +1313,7 @@
     "scope": "single",
     "category": "conflict",
     "droneStatus": "reported",
-    "impactStatus": "unknown",
+    "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
@@ -1325,16 +1325,54 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "6612914c8da730cfad2c007b050cf032849e97dbd559f94f6828908eda4b144e"
+    "recordHash": "ac90c4b37fa635c59d73fe5ecfb76dc61439705f19786b8c6ca3635720fe2146"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-co-2026-12-31-b5fc3f7e19",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Segovia, Colombia",
+    "place": "Segovia",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "date": "2026-12-31",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 4,
+    "updatedAt": "2026-12-31",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-co-2026-12-31-b5fc3f7e19/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "6dbf2f14b350c5a90fdd7f9405f27ae7a8fee7c9c102e77d436a7ce881fc20af"
    }
   },
   {
    "type": "Feature",
    "id": "auto-cu-2026-12-28-ed42d07d50",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -82.4,
+     23.1
+    ]
+   },
    "properties": {
-    "title": "Drone report in Havana, Cuba",
-    "place": "Havana",
+    "title": "US strikes a Havana naval shipyard it says housed Cuban drones",
+    "place": "Port of Havana",
     "country": "Cuba",
     "countryCode": "CU",
     "date": "2026-12-28",
@@ -1346,18 +1384,18 @@
     "category": "conflict",
     "droneStatus": "reported",
     "impactStatus": "reported",
-    "attributionStatus": "none",
-    "review": "auto",
-    "corroboration": "multiple",
-    "revision": 26,
-    "updatedAt": "2026-12-30",
-    "checkedAt": null,
-    "autoCheckedAt": "2026-12-29",
+    "attributionStatus": "claimed",
+    "review": "editor",
+    "corroboration": "curated",
+    "revision": 27,
+    "updatedAt": "2026-12-31",
+    "checkedAt": "2026-12-31",
+    "autoCheckedAt": null,
     "url": "https://droneincidents.com/incident/auto-cu-2026-12-28-ed42d07d50/",
-    "sourceLocationPrecision": "unknown",
-    "geometryBasis": "unavailable",
-    "coordinateGridDegrees": null,
-    "recordHash": "be332e2c3a43abb5d3da7b1cda893515ae9e6f8d09620dad6fd1d972787e9e93"
+    "sourceLocationPrecision": "city",
+    "geometryBasis": "coarsened-public-dossier-coordinates",
+    "coordinateGridDegrees": 0.1,
+    "recordHash": "b84f2c2f4ac6e284f90cc2aff196cca06c9e874007e7ab92c60750a9d37c0799"
    }
   },
   {
@@ -3095,7 +3133,7 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "multiple",
-    "revision": 4,
+    "revision": 6,
     "updatedAt": "2026-12-31",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-31",
@@ -3103,7 +3141,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "31494b3afd4786fe84a781e9f1a9ba2b2445903385acc551ccdea61f2a22ee00"
+    "recordHash": "ef10d2f0633e1b3eefc198956ef42632c7f69c595acd6520ee693d62b057a7dd"
    }
   },
   {
@@ -3968,6 +4006,38 @@
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
     "recordHash": "8a594647238b9d2c3cbc0d8cd8725e906645955996486f2aefde72c7f98289a0"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-mm-2026-12-30-411a84b9b0",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Taungoo, Myanmar",
+    "place": "Taungoo",
+    "country": "Myanmar",
+    "countryCode": "MM",
+    "date": "2026-12-30",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "reported",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2026-12-31T15:34:26+00:00",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-mm-2026-12-30-411a84b9b0/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "d538f54f709d8b3983b4afb1bd80093cac5e7735b2e4f32bfd0ff0b6d7e0667c"
    }
   },
   {
@@ -13245,7 +13315,7 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 2,
+    "revision": 4,
     "updatedAt": "2026-12-28",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-28",
@@ -13253,7 +13323,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "0a88cd6cece055755afb7b9320da4636f781fd9420f309f482c2d68e2683486a"
+    "recordHash": "74b5abbce7dc4f558c7441303ec632032579167c10033fade4509b87b0cc8370"
    }
   },
   {
@@ -13350,6 +13420,38 @@
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
     "recordHash": "05d57f63aa31dd35205f43dcf91c003e89231cb26170eddba9506411ea03932b"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-ru-2026-12-31-b01754946d",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Shebekino, Russia",
+    "place": "Shebekino",
+    "country": "Russia",
+    "countryCode": "RU",
+    "date": "2026-12-31",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "reported",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2026-12-31",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-ru-2026-12-31-b01754946d/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "1ee39e249ec413f77a562cb64cb8060a2e91ab64e4b2e6c72bd57a83fd3d9590"
    }
   },
   {
@@ -16665,7 +16767,7 @@
     "scope": "single",
     "category": "conflict",
     "droneStatus": "reported",
-    "impactStatus": "unknown",
+    "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
@@ -16677,7 +16779,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "aec74ec54c7a303d1784bab9fc68fdf5f8755698708b8fd1b069f6edc1635d04"
+    "recordHash": "e9d8b07f8b800864031db9ad322d62b2c40a89b156fbe465c211763bf89f0177"
    }
   },
   {
@@ -16765,15 +16867,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 2,
-    "updatedAt": "2026-12-30T15:34:11+00:00",
+    "revision": 4,
+    "updatedAt": "2026-12-31",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-30",
     "url": "https://droneincidents.com/incident/auto-sd-2026-12-30-7b27db7d58/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "1f4aca50df292793a35255ab24da9e92e0cf5c3462f9b3d14a154db7aed3e7f6"
+    "recordHash": "ef9244ed414e7fd6c9a51f1637767e8716ef1bb7399520987f61a0344088e240"
    }
   },
   {
@@ -26283,7 +26385,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "6ba9d05f884a0f235d6247547dd3f096bcbe89292dffe67d533fbf303d0cedf2"
+    "recordHash": "bde92b460f7f0b80e5cb9be1fdede693559840ad8ef0ce162c1ec2e7ad0f3d43"
    }
   },
   {
@@ -27651,15 +27753,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 5,
+    "revision": 7,
     "updatedAt": "2026-12-21T03:49:56+00:00",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-20",
+    "autoCheckedAt": "2026-12-21",
     "url": "https://droneincidents.com/incident/auto-ua-2026-12-20-b99d42242d/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "058029233f1aa270f7162d4dd3af6d67225d886e7a3339489610800dc0cf187d"
+    "recordHash": "4f0a6db4047d11f8766f8fd9eaffb4efb23022afa06398bd5ea0d3e18d917ee3"
    }
   },
   {
@@ -28483,15 +28585,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 4,
+    "revision": 6,
     "updatedAt": "2026-12-27",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-27",
+    "autoCheckedAt": "2026-12-28",
     "url": "https://droneincidents.com/incident/auto-ua-2026-12-27-737aab18b2/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "e6cf2e21f0d5347f1466934b709c12ed209c84208a6bc825838e42e3b82fb4a8"
+    "recordHash": "0bc372739fffa12e87c2ccf1b8388df6df6bea49d5af9ec0d21ede42394ed6e1"
    }
   },
   {
@@ -28848,6 +28950,38 @@
   },
   {
    "type": "Feature",
+   "id": "auto-ua-2026-12-29-7b1181c7a0",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Kramatorsk, Ukraine",
+    "place": "Kramatorsk",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2026-12-29",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2026-12-31",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-ua-2026-12-29-7b1181c7a0/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "dff510cacea1bb99beffe6ab12d0fbb5c42c2bac7905e097de1fd2c0901c0ffb"
+   }
+  },
+  {
+   "type": "Feature",
    "id": "auto-ua-2026-12-29-d0be66420f",
    "geometry": null,
    "properties": {
@@ -28995,15 +29129,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 3,
-    "updatedAt": "2026-12-30",
+    "revision": 4,
+    "updatedAt": "2026-12-31",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-30",
     "url": "https://droneincidents.com/incident/auto-ua-2026-12-30-7777bfac54/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "357d6dba114707bc32eaded853a9e82a70272e0f4a8adc485ee54f18969e9d43"
+    "recordHash": "eb83d158d3d97fc2c74acca244d0ad06aafb512a99a5abadc230479fa63d1d4b"
    }
   },
   {
@@ -29035,7 +29169,71 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "38a5cf554f465b7dd26b1125d289d7177759ab52b15d6c48473a4559b68e1aac"
+    "recordHash": "93a462877b994cdcbdaf6cce76bd4159e1c6dcab09f2942a3505d44fd7049cee"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-ua-2026-12-30-e266571e78",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Kherson, Ukraine",
+    "place": "Kherson",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2026-12-30",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 3,
+    "updatedAt": "2026-12-31",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-ua-2026-12-30-e266571e78/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "15353ecf056662f421e18541270b80155c3da48adbb27732970967c7a9148b9f"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-ua-2026-12-31-f691bfcbff",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Kharkiv, Ukraine",
+    "place": "Kharkiv",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2026-12-31",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 4,
+    "updatedAt": "2026-12-31T15:34:26+00:00",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-ua-2026-12-31-f691bfcbff/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "53301ef72f203c8ff7ffd2d70a26d5c9349b99626e672f143e503fb036d8e28a"
    }
   },
   {
@@ -29539,7 +29737,7 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 9,
+    "revision": 11,
     "updatedAt": "2026-12-27",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-28",
@@ -29547,7 +29745,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "79eb64aadf2206f0ef988cf8ccc030ad3094144450029fa0dbd8988789f68edc"
+    "recordHash": "02c91a63cbd5fc8939dbc331443490b773120dee75bfbf292c9cb4b3eb6f3a6b"
    }
   },
   {
