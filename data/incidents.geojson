@@ -2,8 +2,8 @@
  "type": "FeatureCollection",
  "publisher": "DroneLedger",
  "site": "https://droneincidents.com",
- "generated": "2026-12-31T20:47:34+00:00",
- "release": "20261231T205152586453-99f984",
+ "generated": "2027-01-02T00:47:05+00:00",
+ "release": "20270102T004753789453-43c577",
  "license": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -1317,15 +1317,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 4,
+    "revision": 6,
     "updatedAt": "2026-12-30",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-30",
+    "autoCheckedAt": "2026-12-31",
     "url": "https://droneincidents.com/incident/auto-co-2026-12-30-52055ce03b/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "ac90c4b37fa635c59d73fe5ecfb76dc61439705f19786b8c6ca3635720fe2146"
+    "recordHash": "b658f9b00b28356206f20fc15f9653fcc833bf6da053686895592ada5c955a27"
    }
   },
   {
@@ -1349,15 +1349,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 4,
-    "updatedAt": "2026-12-31",
+    "revision": 7,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-31",
     "url": "https://droneincidents.com/incident/auto-co-2026-12-31-b5fc3f7e19/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "6dbf2f14b350c5a90fdd7f9405f27ae7a8fee7c9c102e77d436a7ce881fc20af"
+    "recordHash": "021f2c9e887d99f2f11fdf3c61673cd5769634ca8a54d3654df14a48198a6bd7"
    }
   },
   {
@@ -1974,16 +1974,16 @@
     "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 2,
-    "updatedAt": "2026-11-02T10:55:39+00:00",
+    "corroboration": "multiple",
+    "revision": 4,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-28",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-iq-2026-10-27-8e75257f22/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "58da50bff879c72b431689eef09ab0a50556d9c3f67f42987b8d4b8d178f058c"
+    "recordHash": "e7c9e6b84041a727a2dda27256a3c42fd6f93810c764d220c6303edbad569fd8"
    }
   },
   {
@@ -2300,16 +2300,16 @@
     "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 14,
-    "updatedAt": "2026-11-02T10:55:31+00:00",
+    "corroboration": "multiple",
+    "revision": 17,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-28",
+    "autoCheckedAt": "2026-11-21",
     "url": "https://droneincidents.com/incident/auto-ir-2026-10-25-85ba8ed697/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "e14c5bcb465ea349679e32820e4087d85313d5f1c6fc6ff91759bbd8867fd344"
+    "recordHash": "a3063a0600f485e863112e17c4e59086cdb851da439e79df5f327509786fa3aa"
    }
   },
   {
@@ -3115,10 +3115,16 @@
   {
    "type": "Feature",
    "id": "auto-lb-2026-12-30-777f6a147a",
-   "geometry": null,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.9,
+     34.4
+    ]
+   },
    "properties": {
-    "title": "Drone report in Tripoli, Lebanon",
-    "place": "Tripoli",
+    "title": "Israeli strike on a bus near Tripoli, Lebanon",
+    "place": "Beddawi highway, Tripoli",
     "country": "Lebanon",
     "countryCode": "LB",
     "date": "2026-12-30",
@@ -3130,18 +3136,50 @@
     "category": "conflict",
     "droneStatus": "reported",
     "impactStatus": "reported",
+    "attributionStatus": "claimed",
+    "review": "editor",
+    "corroboration": "curated",
+    "revision": 13,
+    "updatedAt": "2027-01-01",
+    "checkedAt": "2027-01-01",
+    "autoCheckedAt": null,
+    "url": "https://droneincidents.com/incident/auto-lb-2026-12-30-777f6a147a/",
+    "sourceLocationPrecision": "city",
+    "geometryBasis": "coarsened-public-dossier-coordinates",
+    "coordinateGridDegrees": 0.1,
+    "recordHash": "4cbe6c758b3d9db76d03a472c9cd7b197506be4fb6beca7c5e9f905963d7f691"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-lb-2027-01-01-92b137d7fe",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Beirut, Lebanon",
+    "place": "Beirut",
+    "country": "Lebanon",
+    "countryCode": "LB",
+    "date": "2027-01-01",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "multiple",
-    "revision": 6,
-    "updatedAt": "2026-12-31",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-31",
-    "url": "https://droneincidents.com/incident/auto-lb-2026-12-30-777f6a147a/",
+    "autoCheckedAt": "2027-01-01",
+    "url": "https://droneincidents.com/incident/auto-lb-2027-01-01-92b137d7fe/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "ef10d2f0633e1b3eefc198956ef42632c7f69c595acd6520ee693d62b057a7dd"
+    "recordHash": "a9ad9f50f303cef25a06cd82ebdd38a3637191c0b377a092619cccdfc7aef6ba"
    }
   },
   {
@@ -3341,7 +3379,7 @@
    "id": "auto-md-2026-10-23-b7895f9e1f",
    "geometry": null,
    "properties": {
-    "title": "Drone crash reported in Teleneşti region",
+    "title": "Drone report in Teleneşti region, Moldova",
     "place": "Teleneşti region",
     "country": "Moldova",
     "countryCode": "MD",
@@ -3357,15 +3395,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "multiple",
-    "revision": 8,
-    "updatedAt": "2026-11-05",
+    "revision": 10,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-25",
+    "autoCheckedAt": "2026-11-21",
     "url": "https://droneincidents.com/incident/auto-md-2026-10-23-b7895f9e1f/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "b6bef1f5db95626523f36ee4bc05d825d071b92c00acfd794d282a4be13f9d42"
+    "recordHash": "4f9cba089fda9a5fde9ebbade8aa8c1f7a5daab00f944f5a97541fcd1038282e"
    }
   },
   {
@@ -4898,16 +4936,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 20,
-    "updatedAt": "2026-11-02",
+    "corroboration": "multiple",
+    "revision": 26,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-16",
+    "autoCheckedAt": "2026-11-21",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-11-1041e5cde6/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "606c9b3d1592924d38fe524e40f5ea5e0df2b09c57c9c90c603b9fe5a14e6ade"
+    "recordHash": "337d5be815dd1d7fc3aa420cd8dea4b60666a94cf7059207d830282984897703"
    }
   },
   {
@@ -5267,7 +5305,7 @@
    "id": "auto-ru-2026-10-14-4938bcd553",
    "geometry": null,
    "properties": {
-    "title": "Drone report: Russia",
+    "title": "Airport disruption after drone alert in Russia",
     "place": "Russia",
     "country": "Russia",
     "countryCode": "RU",
@@ -5282,16 +5320,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 5,
-    "updatedAt": "2026-11-05",
+    "corroboration": "multiple",
+    "revision": 7,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-14",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-14-4938bcd553/",
     "sourceLocationPrecision": "country",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "f9a51dcd7acb59763782ea1490ec5b510c936679fda0edf65b7597f9bdf2f438"
+    "recordHash": "9e72bc9df45c895953a1f7b61be055269ac8482ea89e30865d28e7167f9c1b30"
    }
   },
   {
@@ -5843,7 +5881,7 @@
    "id": "auto-ru-2026-10-22-4ba7c26d88",
    "geometry": null,
    "properties": {
-    "title": "Drone report: Russia",
+    "title": "Drone report in Russia",
     "place": "Russia",
     "country": "Russia",
     "countryCode": "RU",
@@ -5858,16 +5896,16 @@
     "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 16,
-    "updatedAt": "2026-11-17",
+    "corroboration": "multiple",
+    "revision": 18,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-26",
+    "autoCheckedAt": "2026-11-21",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-22-4ba7c26d88/",
     "sourceLocationPrecision": "country",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "08955341471695d66ed48ed2f627e368940ed9fcda16932ec11d6907f5d20d35"
+    "recordHash": "d2c07c88ca5db60ea7f8906b5e4fad93be3f87dcaacd82e5f758f8130e6fb6ed"
    }
   },
   {
@@ -5907,7 +5945,7 @@
    "id": "auto-ru-2026-10-22-5fd6d7e3b4",
    "geometry": null,
    "properties": {
-    "title": "Residential damage reported after drone attack in Lipetsk",
+    "title": "Drone report in Lipetsk, Russia",
     "place": "Lipetsk",
     "country": "Russia",
     "countryCode": "RU",
@@ -5922,16 +5960,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 23,
-    "updatedAt": "2026-11-08T04:02:26+00:00",
+    "corroboration": "multiple",
+    "revision": 26,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-26",
+    "autoCheckedAt": "2026-11-14",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-22-5fd6d7e3b4/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "cc7a56ce9c6295cb9bbb835c58bfd8e90f5ba246478680c30a6643a7b7f76875"
+    "recordHash": "38ec27aebd0b23af49082d54d71f06f6757bb2423f215fa6e791fa14f7eeea59"
    }
   },
   {
@@ -6018,16 +6056,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 6,
-    "updatedAt": "2026-11-02T10:55:53+00:00",
+    "corroboration": "multiple",
+    "revision": 9,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-26",
+    "autoCheckedAt": "2026-11-14",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-22-b02f513251/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "63abb16f72e3c9d2ca0eed497f5c29f78f9ab033a8f22a7550daa14f56b0328d"
+    "recordHash": "bc21f8b8bf255c2055bfc98063880d9fc0a2f1549c785129f9070a5750c96e38"
    }
   },
   {
@@ -6227,7 +6265,7 @@
    "id": "auto-ru-2026-10-24-00f5aea077",
    "geometry": null,
    "properties": {
-    "title": "Fire reported after drone attack in Tolyatti",
+    "title": "Drone report in Tolyatti, Russia",
     "place": "Tolyatti",
     "country": "Russia",
     "countryCode": "RU",
@@ -6242,16 +6280,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 10,
-    "updatedAt": "2026-11-05",
+    "corroboration": "multiple",
+    "revision": 12,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-24",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ru-2026-10-24-00f5aea077/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "b723d6d86d6057dfa35160750023dab46a270779f47429f2c2d3ddc6bbc7d216"
+    "recordHash": "57f8339fb8cd6c5dc5bf40737e8f7c66f966cf42bf055309b1c57cbbab9ca4cc"
    }
   },
   {
@@ -7179,7 +7217,7 @@
     "sourceLocationPrecision": "country",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "5f12c841e4f38f73b64d3a28bdcf6893fb254e970a31839c37940d9a1f32d898"
+    "recordHash": "b0c5090282c20e2e327195979a2ceaffaa20622d96136303df9b2891f6845234"
    }
   },
   {
@@ -13444,14 +13482,14 @@
     "review": "auto",
     "corroboration": "single",
     "revision": 2,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01T03:32:51+00:00",
     "checkedAt": null,
     "autoCheckedAt": "2026-12-31",
     "url": "https://droneincidents.com/incident/auto-ru-2026-12-31-b01754946d/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "1ee39e249ec413f77a562cb64cb8060a2e91ab64e4b2e6c72bd57a83fd3d9590"
+    "recordHash": "c012a6fa4ebcadedb45acd2aa2d1b87051497b6b759b9503195771af3e0a8c5a"
    }
   },
   {
@@ -15746,16 +15784,16 @@
     "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 4,
-    "updatedAt": "2026-11-03T04:01:46+00:00",
+    "corroboration": "multiple",
+    "revision": 6,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-13",
+    "autoCheckedAt": "2026-11-07",
     "url": "https://droneincidents.com/incident/auto-sd-2026-10-11-a5164b9deb/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "ec873f77a86024d3f5b8d518ee34c3cca5969d18a0b636947a5c71a5c89bef5b"
+    "recordHash": "ea17f060b4c4e667ac1220107df542de2d9ba5324d84fad7451e87ae081d1279"
    }
   },
   {
@@ -15811,15 +15849,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "multiple",
-    "revision": 12,
+    "revision": 14,
     "updatedAt": "2026-11-17T22:48:31+00:00",
     "checkedAt": null,
-    "autoCheckedAt": "2026-11-15",
+    "autoCheckedAt": "2026-12-13",
     "url": "https://droneincidents.com/incident/auto-sd-2026-10-18-48610a0d82/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "e4d636cdf72cc81ac06d508b9cfa7a66819d6af77e8af15db17fd79b7543887a"
+    "recordHash": "80cf91fa5a37d2e0da58afccf070868af54fa2b0d4a4e9998357faecf80cf1f9"
    }
   },
   {
@@ -16063,19 +16101,19 @@
     "scope": "single",
     "category": "conflict",
     "droneStatus": "reported",
-    "impactStatus": "unknown",
+    "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 14,
-    "updatedAt": "2026-10-29",
+    "corroboration": "multiple",
+    "revision": 17,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-29",
+    "autoCheckedAt": "2026-12-13",
     "url": "https://droneincidents.com/incident/auto-sd-2026-10-27-7d2e3869f2/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "8b1aa3adc3006c071fb29c319173de5f2f16194003a41ddd70c6002ef514daee"
+    "recordHash": "3104dfef68c7aa899f65d494460b3115159bc61147f0760a738f8b34df65fd67"
    }
   },
   {
@@ -16880,6 +16918,38 @@
   },
   {
    "type": "Feature",
+   "id": "auto-sd-2026-12-31-7bbf5c95af",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Al Qadarif, Sudan",
+    "place": "Al Qadarif",
+    "country": "Sudan",
+    "countryCode": "SD",
+    "date": "2026-12-31",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "reported",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 11,
+    "updatedAt": "2027-01-01T15:38:22+00:00",
+    "checkedAt": null,
+    "autoCheckedAt": "2027-01-01",
+    "url": "https://droneincidents.com/incident/auto-sd-2026-12-31-7bbf5c95af/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "4835464c70f15d097170501394bd2632e76b2411ff60b9d6ae7d3b135c16ed0f"
+   }
+  },
+  {
+   "type": "Feature",
    "id": "auto-sy-2026-10-20-0341848d4d",
    "geometry": null,
    "properties": {
@@ -17099,7 +17169,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "a9bdb5af8a67dd2108c3797705e2ce25c71c9a1d2c55566683a9336556077a5f"
+    "recordHash": "87733a1ccc8c88fa3574c068dc8b5df1cd534eff588d6a4514668a972cb61880"
    }
   },
   {
@@ -17151,19 +17221,19 @@
     "scope": "single",
     "category": "conflict",
     "droneStatus": "reported",
-    "impactStatus": "unknown",
+    "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 6,
-    "updatedAt": "2026-11-02",
+    "corroboration": "multiple",
+    "revision": 9,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-13",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-11-b55bbe8ac4/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "c88bd82848f8d1507f4780ed20d191160a095a85ac95ad6f16a8484dbcf79cee"
+    "recordHash": "33bb673e817f539835ef702c4d8d37c19da89a134d2fb4d485b7f348781f5e70"
    }
   },
   {
@@ -17442,16 +17512,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 5,
-    "updatedAt": "2026-11-21T15:38:18+00:00",
+    "corroboration": "multiple",
+    "revision": 7,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-14",
+    "autoCheckedAt": "2026-11-21",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-13-d50cf15922/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "189c15d11fd881b59b3b4d03f5f77acce95a1edf43fda1197c7c1493b1dfec47"
+    "recordHash": "3cf1971f557ea2f7b3ff2809c590161d8008d1200000c51537260e9c16f606e8"
    }
   },
   {
@@ -17602,16 +17672,16 @@
     "impactStatus": "unknown",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 3,
-    "updatedAt": "2026-11-03",
+    "corroboration": "multiple",
+    "revision": 5,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-15",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-15-0d4a5ebaf7/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "eb369c60a86160022cf8f8590114afc4edc5e3cdc51162fcffe1ae011c7f2fc8"
+    "recordHash": "a9c67b988e8512be839f3aa247ac3b238af1d3c827461566b8844fb1561be89c"
    }
   },
   {
@@ -17667,15 +17737,15 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "multiple",
-    "revision": 10,
-    "updatedAt": "2026-11-21T15:38:18+00:00",
+    "revision": 12,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-11-06",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-15-3bd3b47439/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "3ded5fb698b76755c288b71b361b77ddd224ae3ea513d75d2cf8b6e46dffc5af"
+    "recordHash": "12bd1c259f672f872d5c3504fbd7be996c05fc47b48bc7e46171c15b76617409"
    }
   },
   {
@@ -17698,16 +17768,16 @@
     "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 5,
-    "updatedAt": "2026-11-12T13:23:15+00:00",
+    "corroboration": "multiple",
+    "revision": 7,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-16",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-15-d67ea84fe0/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "e37b2ed1683cb71b8c274633fde196699f51fc831510a07ce962246c2e0a0c04"
+    "recordHash": "e2bd748f59e4c376b1616c67b6c4981ef9503bbd7cf618d6b85ba7f611fdc67b"
    }
   },
   {
@@ -18335,19 +18405,19 @@
     "scope": "single",
     "category": "conflict",
     "droneStatus": "reported",
-    "impactStatus": "unknown",
+    "impactStatus": "reported",
     "attributionStatus": "none",
     "review": "auto",
-    "corroboration": "single",
-    "revision": 6,
-    "updatedAt": "2026-10-27",
+    "corroboration": "multiple",
+    "revision": 8,
+    "updatedAt": "2027-01-01",
     "checkedAt": null,
-    "autoCheckedAt": "2026-10-27",
+    "autoCheckedAt": "2026-11-15",
     "url": "https://droneincidents.com/incident/auto-ua-2026-10-21-55b6dd30d4/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "a0cdfd7f1ff66b8e425c26bedb146f66c654f8d58a9cc045965aff7b5079bdef"
+    "recordHash": "c2b9c1e768a397ba0f5645fac18d51033ce7f2ccba7295a6188aca40ff71de3b"
    }
   },
   {
@@ -20843,7 +20913,7 @@
     "sourceLocationPrecision": "country",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "9a8cda04fc4bd4c571626e93f84212dcce33d5dbf3b3c351adc9ecf79e181401"
+    "recordHash": "70904b7cc05b94b620590062c867ffb5ca7166eb26d148e9c189eca4133fccd4"
    }
   },
   {
@@ -26385,7 +26455,7 @@
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "bde92b460f7f0b80e5cb9be1fdede693559840ad8ef0ce162c1ec2e7ad0f3d43"
+    "recordHash": "6ba9d05f884a0f235d6247547dd3f096bcbe89292dffe67d533fbf303d0cedf2"
    }
   },
   {
@@ -29142,6 +29212,38 @@
   },
   {
    "type": "Feature",
+   "id": "auto-ua-2026-12-30-aa6e6ee5e7",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Ukraine",
+    "place": "Ukraine",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2026-12-30",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2026-12-31",
+    "checkedAt": null,
+    "autoCheckedAt": "2026-12-31",
+    "url": "https://droneincidents.com/incident/auto-ua-2026-12-30-aa6e6ee5e7/",
+    "sourceLocationPrecision": "country",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "57cfd9976e581c30c46c3724ed1103fb6dc6677d57b526920aff8a5009f882fc"
+   }
+  },
+  {
+   "type": "Feature",
    "id": "auto-ua-2026-12-30-b52c5fdbb1",
    "geometry": null,
    "properties": {
@@ -29225,15 +29327,79 @@
     "attributionStatus": "none",
     "review": "auto",
     "corroboration": "single",
-    "revision": 4,
+    "revision": 14,
     "updatedAt": "2026-12-31T15:34:26+00:00",
     "checkedAt": null,
-    "autoCheckedAt": "2026-12-31",
+    "autoCheckedAt": "2027-01-01",
     "url": "https://droneincidents.com/incident/auto-ua-2026-12-31-f691bfcbff/",
     "sourceLocationPrecision": "unknown",
     "geometryBasis": "unavailable",
     "coordinateGridDegrees": null,
-    "recordHash": "53301ef72f203c8ff7ffd2d70a26d5c9349b99626e672f143e503fb036d8e28a"
+    "recordHash": "3dddbccbc678a0f2703a6fc628b8dd2db1089a0d83677bc1b1f6cff2c314d6a6"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-ua-2027-01-01-58945d6e46",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Slovyansk, Ukraine",
+    "place": "Slovyansk",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2027-01-01",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "unknown",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 2,
+    "updatedAt": "2027-01-01",
+    "checkedAt": null,
+    "autoCheckedAt": "2027-01-01",
+    "url": "https://droneincidents.com/incident/auto-ua-2027-01-01-58945d6e46/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "639b6d62b925f9ab13507f310b305531edd9b99f02c4433d4fd4f91b0893ace3"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "auto-ua-2027-01-01-be652f37df",
+   "geometry": null,
+   "properties": {
+    "title": "Drone report in Zaporizhzhia region, Ukraine",
+    "place": "Zaporizhzhia region",
+    "country": "Ukraine",
+    "countryCode": "UA",
+    "date": "2027-01-01",
+    "dateKind": "event",
+    "windowStart": null,
+    "windowEnd": null,
+    "windowBasis": null,
+    "scope": "single",
+    "category": "conflict",
+    "droneStatus": "reported",
+    "impactStatus": "reported",
+    "attributionStatus": "none",
+    "review": "auto",
+    "corroboration": "single",
+    "revision": 3,
+    "updatedAt": "2027-01-01",
+    "checkedAt": null,
+    "autoCheckedAt": "2027-01-01",
+    "url": "https://droneincidents.com/incident/auto-ua-2027-01-01-be652f37df/",
+    "sourceLocationPrecision": "unknown",
+    "geometryBasis": "unavailable",
+    "coordinateGridDegrees": null,
+    "recordHash": "a2f7acd21a03a1e50415d5d97932b91cac5338de16fea9fa7399cb2adf3d41f9"
    }
   },
   {
